@@ -34,6 +34,9 @@ Do not write a topic that overlaps an existing guide; extend that guide instead.
 - [x] ambulance-claim-denied (2026-11-23)
 - [x] genetic-testing-denied (2026-11-23)
 - [x] fertility-treatment-denied (2026-11-23)
+- [x] bariatric-surgery-denied (2026-11-30)
+- [x] autism-aba-therapy-denied (2026-11-30)
+- [x] dental-vision-denied-medical-plan (2026-11-30)
 
 ## Priority 1 — high search intent, clear pain point
 - [ ] Emergency room visit denied: your rights under the ACA and the No Surprises Act — SKIPPED 2026-10-26: overlaps prior-authorization-denial (no PA for emergencies, prudent layperson) and out-of-network-denial (No Surprises Act); extend those instead (changes to existing guides need Joe's review)
@@ -54,11 +57,11 @@ Do not write a topic that overlaps an existing guide; extend that guide instead.
 - [x] Ambulance claim denied — ambulance-claim-denied (2026-11-23)
 - [x] Genetic testing denied — genetic-testing-denied (2026-11-23)
 - [x] Fertility treatment denied — fertility-treatment-denied (2026-11-23)
-- [ ] Bariatric surgery denied
-- [ ] Autism / ABA therapy denied
+- [x] Bariatric surgery denied — bariatric-surgery-denied (2026-11-30)
+- [x] Autism / ABA therapy denied — autism-aba-therapy-denied (2026-11-30)
 - [ ] Gender-affirming care denied (facts and process only; check state law)
-- [ ] Cancer treatment or clinical trial costs denied
-- [ ] Dental or vision claim denied under a medical plan
+- [ ] Cancer treatment or clinical trial costs denied — SKIPPED 2026-11-30: clinical trial routine-cost rules already covered in experimental-investigational-denial; extend that guide instead (needs Joe's review)
+- [x] Dental or vision claim denied under a medical plan — dental-vision-denied-medical-plan (2026-11-30)
 
 ## Priority 3 — process and next steps
 - [ ] How long does an insurance appeal take? (decision timelines by plan type)
