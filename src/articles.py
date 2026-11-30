@@ -330,6 +330,73 @@ SRC = {
                   'https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/aca-part-72'),
     "cms_bp15": ('CMS: Medicare Benefit Policy Manual, Chapter 15 (Section 20.1, treatment for infertility)',
                  'https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c15.pdf'),
+    # --- 2026-11-30: bariatric surgery, autism/ABA, dental and vision ---
+    "ncd_1001": ('CMS: National Coverage Determination 100.1, Bariatric Surgery for Treatment of Co-Morbid Conditions Related to Morbid Obesity',
+                 'https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?NCDId=57'),
+    "medicare_bariatric": ('Medicare.gov: Bariatric surgery coverage',
+                           'https://www.medicare.gov/coverage/bariatric-surgery'),
+    "cms_ehb_benchmarks": ('CMS: Information on Essential Health Benefits (EHB) Benchmark Plans',
+                           'https://www.cms.gov/marketplace/resources/data/essential-health-benefits'),
+    "cms_az_bmp": ('CMS: Arizona EHB Benchmark Plan summary (PY 2025-2027)',
+                   'https://www.cms.gov/files/document/az-bmp-summary-py2025-2027.pdf'),
+    "cms_ca_bmp": ('CMS: California EHB Benchmark Plan summary (PY 2025-2027)',
+                   'https://www.cms.gov/files/document/ca-bmp-summary-py2025-2027.pdf'),
+    "cms_ut_bmp": ('CMS: Utah EHB Benchmark Plan summary (PY 2025-2027)',
+                   'https://www.cms.gov/files/document/ut-bmp-summary-py2025-2027.pdf'),
+    "mia_mandates": ("Maryland Insurance Administration: Maryland's Mandated Benefits for Large Group Plans and Grandfathered Plans",
+                     'https://insurance.maryland.gov/Consumer/Documents/publicnew/mandatedbenefits.pdf'),
+    "medicaid_obesity": ('Medicaid.gov: Medicaid Can Cover Obesity-Related Services',
+                         'https://www.medicaid.gov/about-us/program-history/medicaid-50th-anniversary/entry/47693'),
+    "kff_regulation": ('KFF: Health Policy 101 — The Regulation of Private Health Insurance (Oct. 2025)',
+                       'https://www.kff.org/patient-consumer-protections/health-policy-101-the-regulation-of-private-health-insurance/'),
+    "cms_cib_autism": ('CMS: Informational Bulletin, Clarification of Medicaid Coverage of Services to Children with Autism (July 7, 2014)',
+                       'https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/CIB-07-07-14.pdf'),
+    "cms_aba_toolkit": ('CMS: State Medicaid & CHIP Applied Behavior Analysis Toolkit (Aug. 2026)',
+                        'https://www.medicaid.gov/medicaid/downloads/autism-services-aba-toolkit.pdf'),
+    "cms_aba_pr": ('CMS press release: CMS Launches New State Toolkit to Protect Children with Autism (Aug. 4, 2026)',
+                   'https://www.cms.gov/newsroom/press-releases/cms-launches-new-state-toolkit-protect-children-autism-strengthen-oversight-applied-behavior'),
+    "dol_faq39": ('DOL/HHS/Treasury: FAQs About Mental Health and Substance Use Disorder Parity Implementation, Part 39 (Sept. 2019)',
+                  'https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/aca-part-39-final'),
+    "dol_rtc2024": ('DOL/HHS/Treasury: 2024 MHPAEA Report to Congress',
+                    'https://www.dol.gov/sites/dolgov/files/ebsa/laws-and-regulations/laws/mental-health-parity/report-to-congress-2024.pdf'),
+    "hcgov_habilitative": ('HealthCare.gov glossary: Habilitative/habilitation services',
+                           'https://www.healthcare.gov/glossary/habilitative-habilitation-services/'),
+    "cdi_autism": ('California Department of Insurance: CDI Action to Secure Insurance Coverage for Autism',
+                   'https://www.insurance.ca.gov/01-consumers/110-health/60-resources/05-autism/'),
+    "nydfs_cl2014_06": ('New York DFS: Insurance Circular Letter No. 6 (2014), Standards for Insurance Coverage for Applied Behavior Analysis',
+                        'https://www.dfs.ny.gov/industry_guidance/circular_letters/cl2014_06'),
+    "tdi_parity_2026": ('Texas Department of Insurance: Mental Health Parity Annual Report (Aug. 2026)',
+                        'https://tdi.texas.gov/reports/documents/mental-health-parity-annual-report.pdf'),
+    "opm_cl2016_07": ('OPM: FEHB Carrier Letter 2016-07, 2017 HMO Technical Guidance',
+                      'https://www.opm.gov/healthcare-insurance/carriers/fehb/2016/2016-07.pdf'),
+    "tricare_aba": ('TRICARE: Applied Behavior Analysis',
+                    'https://tricare.mil/CoveredServices/IsItCovered/AppliedBehaviorAnalysis'),
+    "medicare_dental": ('Medicare.gov: Dental service coverage',
+                        'https://www.medicare.gov/coverage/dental-services'),
+    "cms_dental": ('CMS: Medicare Dental Coverage',
+                   'https://www.cms.gov/medicare/coverage/dental'),
+    "cfr_41115_ecfr": ('42 CFR 411.15 (Medicare exclusions, including dental services, eCFR)',
+                       'https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-411/subpart-A/section-411.15'),
+    "cms_pfs2025": ('CMS fact sheet: Calendar Year 2025 Medicare Physician Fee Schedule Final Rule',
+                    'https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2025-medicare-physician-fee-schedule-final-rule'),
+    "medicare_notcovered": ("Medicare.gov: What's not covered by Original Medicare",
+                            'https://www.medicare.gov/providers-services/original-medicare/not-covered'),
+    "medicare_cataract": ('Medicare.gov: Cataract surgery coverage',
+                          'https://www.medicare.gov/coverage/cataract-surgery'),
+    "medicare_diabetic_eye": ('Medicare.gov: Eye exams (for diabetes)',
+                              'https://www.medicare.gov/coverage/eye-exams-for-diabetes'),
+    "medicare_glaucoma": ('Medicare.gov: Glaucoma test coverage',
+                          'https://www.medicare.gov/coverage/glaucoma-screenings'),
+    "kff_ma2026": ('KFF: Medicare Advantage in 2026 — Premiums, Out-of-Pocket Limits, Supplemental Benefits, and Prior Authorization',
+                   'https://www.kff.org/medicare/medicare-advantage-in-2026-premiums-out-of-pocket-limits-supplemental-benefits-and-prior-authorization/'),
+    "hcgov_dental": ('HealthCare.gov: Dental coverage in the Health Insurance Marketplace',
+                     'https://www.healthcare.gov/coverage/dental-coverage/'),
+    "hcgov_vision": ('HealthCare.gov glossary: Vision coverage',
+                     'https://www.healthcare.gov/glossary/vision-or-vision-coverage/'),
+    "medicaid_dental": ('Medicaid.gov: Dental care',
+                        'https://www.medicaid.gov/medicaid/benefits/dental-care'),
+    "oid_dental": ('Oklahoma Insurance Department: Medically Necessary Dental Procedure for Disabled or Minors (Bulletin, Jan. 2010)',
+                   'https://www.oid.ok.gov/wp-content/uploads/2019/10/Medically-Necessary-Dental-Procedure-for-Minors.pdf'),
 }
 
 # hub tags: plan:<id> or reason:<id> or start
@@ -792,6 +859,7 @@ ARTICLES = [
 <h2>Next steps</h2>
 <p>External review generally covers denials based on medical judgment, including "experimental" denials. Pure contract disputes may be handled differently depending on your state. <a href="/states/">Check your state</a>.</p>
 <p>Denied IVF or other fertility care? See <a href="/guides/fertility-treatment-denied/">fertility treatment denied</a>.</p>
+<p>Dental or eye care denied by your medical plan or Medicare? See <a href="/guides/dental-vision-denied-medical-plan/">dental or vision care denied</a>.</p>
 """,
 "faq": [
 ("What does denial code CO-96 mean?",
@@ -1094,6 +1162,7 @@ ARTICLES = [
 
 <h2>A note on the federal rules in 2026</h2>
 <p>New federal parity rules were issued in September 2024. On May 15, 2025, the Departments of Labor, Health and Human Services, and the Treasury said they would not enforce the parts of that rule that were new while a lawsuit over it is pending, plus 18 months. The Departments have also said they are reconsidering the 2024 rule, so its future is uncertain. The parity law itself, including the 2021 requirement that plans do comparative analyses, and the earlier 2013 rules are still in effect. Your rights described above come from the law and those earlier rules.</p>
+<p>Autism treatment or ABA therapy denied? See <a href="/guides/autism-aba-therapy-denied/">autism or ABA therapy denied</a>.</p>
 """,
 "faq": [
 ("Does parity mean my plan has to cover mental health care?",
@@ -1175,6 +1244,7 @@ ARTICLES = [
 
 <h2>Compounded and cash-price options</h2>
 <p>The FDA declared the shortages of tirzepatide injection (first on October 2, 2024, confirmed December 19, 2024) and semaglutide injection (February 21, 2025) resolved. The FDA notes that compounded drugs are not FDA-approved. If you pay cash through a discount program such as TrumpRx, KFF notes those payments don't count toward your insurance deductible or out-of-pocket maximum.</p>
+<p>Weight-loss surgery denied? See <a href="/guides/bariatric-surgery-denied/">bariatric surgery denied</a>.</p>
 """,
 "faq": [
 ("Why was Ozempic approved for my friend but denied for me?",
@@ -2238,5 +2308,215 @@ ARTICLES = [
 ],
 "related": ['not-covered-denial', 'employer-plan-appeal', 'external-review'],
 "sources": ['kff_fertility', 'kff_ivf_2025', 'hcgov_ehb', 'cms_roundup_20241018', 'kff_infertility_states', 'dmhc_sb729', 'nydfs_infertility', 'dol_faq72', 'cms_bp15', 'hcgov_internal', 'hcgov_external'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'bariatric-surgery-denied',
+"tags": ['reason:medical_necessity'],
+"reviewed": ('2026-11-30', 'November 30, 2026'),
+"title": 'Bariatric Surgery Denied by Insurance? How to Appeal',
+"h1": 'Bariatric (weight-loss) surgery denied',
+"desc": "Insurance denied gastric bypass, sleeve or other weight-loss surgery? Medicare's criteria, why private plan coverage depends on your state, and how to appeal.",
+"minutes": 8,
+"short": "<p><strong>Short answer:</strong> First find out whether your plan <strong>excludes</strong> weight-loss surgery or says you <strong>didn't meet its criteria</strong>. Medicare covers some bariatric procedures for people with a BMI of 35 or higher, at least one obesity-related health condition, and a history of medical treatment for obesity that didn't work. Private plan coverage varies by state and by plan. Criteria denials can sometimes be addressed with records, and denials based on medical judgment can usually go to an <strong>independent external review</strong>.</p>",
+"body": """
+<h2>Two kinds of bariatric surgery denials</h2>
+<ul>
+<li><strong>Excluded benefit.</strong> The plan doesn't cover surgery for obesity at all. An appeal has to show the exclusion doesn't apply, for example that a state law requires your plan to cover it, or that the plan's own documents cover it. <a href="/guides/not-covered-denial/">How to answer a "not covered" denial</a>.</li>
+<li><strong>Criteria not met.</strong> The plan covers bariatric surgery but says you don't qualify yet, or that the procedure isn't medically necessary for you. Records of your BMI history, related conditions and past treatment can matter here. <a href="/guides/not-medically-necessary-denial/">How to appeal a medical necessity denial</a>.</li>
+</ul>
+<p>The denial letter should tell you which one it is. If it doesn't, call and ask: "Is this surgery excluded under my plan, or did I not meet the criteria? Please send me the criteria you used." Job-based plans must give you, free on request, reasonable access to the documents relevant to your claim. <a href="/guides/how-to-read-a-denial-letter/">How to read a denial letter</a>.</p>
+
+<h2>Medicare's rules</h2>
+<p>Medicare Part B covers some bariatric surgical procedures, like gastric bypass and laparoscopic banding surgery, if you meet certain conditions related to morbid obesity. Those conditions are set out in a national coverage rule, NCD 100.1. You must:</p>
+<ul>
+<li>Have a <strong>body-mass index (BMI) of 35 or higher</strong>,</li>
+<li>Have <strong>at least one co-morbidity</strong> related to obesity (CMS has determined that type 2 diabetes counts), and</li>
+<li>Have been <strong>previously unsuccessful with medical treatment</strong> for obesity.</li>
+</ul>
+<p>Procedures covered nationally under those criteria are open and laparoscopic Roux-en-Y gastric bypass, open and laparoscopic biliopancreatic diversion with duodenal switch, and laparoscopic adjustable gastric banding. For stand-alone <strong>laparoscopic sleeve gastrectomy</strong>, Medicare's regional contractors decide coverage in their own areas, using the same three criteria. Some procedures are non-covered nationally, and CMS states that treatments for obesity alone remain non-covered. Facilities no longer have to be certified for Medicare to pay.</p>
+<p>Medicare.gov notes that it's hard to predict surgery costs in advance. You'll pay the Part A deductible if you're admitted, the Part B deductible, and possibly copayments. Medicare doesn't cover your travel to a bariatric surgery center.</p>
+<p><strong>Medicare Advantage</strong> plans must cover the services Original Medicare covers and follow Medicare's national coverage determinations. If your Advantage plan denies surgery you meet the NCD criteria for, say so in your appeal and quote the criteria. <a href="/guides/medicare-advantage-appeal/">How to appeal a Medicare Advantage denial</a>. In Original Medicare, file your appeal by the date on your Medicare Summary Notice. <a href="/guides/original-medicare-appeal/">How Original Medicare appeals work</a>.</p>
+
+<h2>Marketplace and individual plans: it depends on your state</h2>
+<p>Essential health benefits for Marketplace and other individual and small-group plans are defined by each state's <strong>benchmark plan</strong>, and states can choose new benchmarks. Bariatric surgery is covered in some states' benchmarks and not in others. CMS's published summaries for 2025 to 2027 show, for example:</p>
+<ul>
+<li><strong>Arizona:</strong> covered, for patients with a BMI of 35 or higher who are 18 or older or have reached full expected skeletal growth. Some procedures are excluded.</li>
+<li><strong>California:</strong> covered.</li>
+<li><strong>Utah:</strong> not covered. The benchmark excludes obesity surgery "such as gastric bypass, lap-band surgery."</li>
+</ul>
+<p>You can look up your state's benchmark summary on CMS's EHB page. Your own plan's Summary of Benefits and Coverage and policy are what control your claim.</p>
+
+<h2>Job-based plans and state mandates</h2>
+<p>Some states require certain insurance policies to cover obesity surgery. Maryland, for example, lists a mandate for large group and grandfathered plans to cover surgical treatment for morbid obesity that the National Institutes of Health recognizes as effective and that is consistent with NIH guidelines, to the same extent as other medically necessary surgery.</p>
+<p>State mandates generally don't reach <strong>self-insured employer plans</strong>. KFF explains that most state insurance laws, including benefit mandates, don't apply to self-insured ERISA plans. Ask HR or your plan administrator whether your plan is self-funded. If it is, the plan's own terms decide coverage. <a href="/guides/employer-plan-appeal/">How to appeal a job-based plan denial</a>.</p>
+
+<h2>Medicaid</h2>
+<p>States decide what services Medicaid covers for adults, so coverage of bariatric surgery depends on your state's program. Ask your Medicaid plan for its criteria in writing. If you're denied, you have the right to appeal and then ask for a state fair hearing. <a href="/guides/medicaid-appeal/">How to appeal a Medicaid denial</a>.</p>
+
+<h2>How to appeal</h2>
+<ol>
+<li><strong>Get the denial reason and the criteria in writing.</strong> Ask for the exact plan provision or medical policy, and the clinical criteria the reviewer used.</li>
+<li><strong>Compare your records to each criterion.</strong> Make a simple list: the criterion, and the page in your records that shows you meet it. Check that your records show dated BMI readings, your obesity-related conditions, and your past weight-management treatment.</li>
+<li><strong>Ask your surgeon for a letter</strong> that answers the plan's criteria point by point: your BMI history, your obesity-related conditions and how they're treated, what treatment you've tried before and the results, and why the specific procedure is appropriate for you. <a href="/guides/letter-of-medical-necessity/">What the letter should include</a>.</li>
+<li><strong>File the internal appeal within 180 days</strong> of the denial notice. For surgery you haven't had yet, the plan generally must decide within 30 days. <a href="/deadline/">Work out your deadline</a> · <a href="/guides/how-to-appeal-a-health-insurance-denial/">How to appeal step by step</a>.</li>
+<li><strong>Ask for external review</strong> if the plan says no again. You generally have 4 months after the final denial. An independent reviewer decides, and your insurer is required by law to accept the reviewer's decision. <a href="/guides/external-review/">How external review works</a>.</li>
+<li><strong>Contact your state insurance department</strong> if you think a fully insured plan isn't following a state mandate. <a href="/states/">Find your state's contacts</a>.</li>
+</ol>
+<p>If you were also denied a weight-loss drug, that has its own rules: <a href="/guides/glp1-drug-denial/">GLP-1 drug denials</a>.</p>
+""",
+"faq": [
+("What BMI does Medicare require for bariatric surgery?",
+ "Medicare's national coverage rule requires a BMI of 35 or higher, at least one obesity-related co-morbidity, and previous unsuccessful medical treatment for obesity."),
+("Does Medicare cover gastric sleeve surgery?",
+ "Medicare's regional contractors decide coverage of stand-alone laparoscopic sleeve gastrectomy in their areas, using the same BMI, co-morbidity and prior-treatment criteria."),
+("Do Marketplace plans have to cover bariatric surgery?",
+ "It depends on your state. Essential health benefits are defined by each state's benchmark plan, and some benchmarks cover bariatric surgery while others exclude it."),
+("How long do I have to appeal a bariatric surgery denial?",
+ "For most private plans, 180 days from the denial notice. If the plan upholds the denial, you generally have 4 months to ask for external review."),
+],
+"related": ['not-medically-necessary-denial', 'glp1-drug-denial', 'external-review'],
+"sources": ['ncd_1001', 'medicare_bariatric', 'cfr_422101', 'cms_ehb_benchmarks', 'cms_az_bmp', 'cms_ca_bmp', 'cms_ut_bmp', 'mia_mandates', 'kff_regulation', 'medicaid_obesity', 'cfr_438408_lii', 'medicare_appeals', 'erisa_ecfr', 'hcgov_internal', 'hcgov_external'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'autism-aba-therapy-denied',
+"tags": ['reason:mental_health'],
+"reviewed": ('2026-11-30', 'November 30, 2026'),
+"title": 'Autism or ABA Therapy Denied by Insurance? How to Appeal',
+"h1": 'Autism or ABA therapy denied',
+"desc": "Insurance or Medicaid denied ABA therapy or other autism treatment? How parity law, state mandates and Medicaid's EPSDT rules apply, and how to appeal.",
+"minutes": 9,
+"short": "<p><strong>Short answer:</strong> No single federal law requires every plan to cover ABA (applied behavior analysis). But federal regulators treat autism as a <strong>mental health condition</strong> under parity law, and they have found blanket ABA exclusions in job-based plans to violate it. Some states require fully insured plans to cover autism treatment. Medicaid must cover <strong>medically necessary</strong> services for children under 21, which can include ABA-type services. Ask which rule your plan relied on, and appeal with your child's treatment records.</p>",
+"body": """
+<h2>Which rules apply to your plan</h2>
+<ul>
+<li><strong>Job-based plans:</strong> federal mental health parity law, and for fully insured plans, your state's autism law.</li>
+<li><strong>Marketplace and individual plans:</strong> parity law, your state's benchmark plan, and state law.</li>
+<li><strong>Medicaid and CHIP:</strong> the EPSDT benefit for children under 21.</li>
+<li><strong>Federal employees and military families:</strong> FEHB and TRICARE have their own ABA rules.</li>
+</ul>
+
+<h2>Parity: autism treatment can't be singled out</h2>
+<p>The federal mental health parity law (MHPAEA) says that if a plan covers mental health benefits, it can't limit them more strictly than medical and surgical benefits. The Departments of Labor, HHS and Treasury state that autism spectrum disorder is a mental health condition for purposes of the law.</p>
+<p>In a 2019 FAQ, the agencies described a plan that treated autism as a mental health condition but, in practice, excluded ABA therapy for children with autism as "experimental," even though professional guidelines and trials support its use for certain children. Their answer: the plan does not comply with parity, because it applied that limit more strictly to mental health benefits than to medical ones. The answer is tied to those facts. It doesn't say every plan must cover ABA, but it shows how parity arguments work.</p>
+<p>The agencies' 2024 report to Congress lists exclusions of ABA therapy for autism among the impermissible exclusions they have found, and reports cases where plans removed them. In one, a self-funded plan that excluded ABA re-processed over 1,100 claims, paying over $250,000. In another, a plan dropped an exclusion of ABA for participants over age 18.</p>
+<p>Parity applies to job-based plans and to individual and Marketplace plans. In May 2025 the agencies said they would not enforce the parts of the 2024 parity rule that are new compared with the 2013 rule while litigation continues, plus 18 months. The law itself and the 2013 rule still apply. <a href="/guides/mental-health-parity-denial/">How to use parity rules in an appeal</a>.</p>
+
+<h2>State autism laws</h2>
+<p>Some states require insurance coverage of autism treatment. Examples from state insurance regulators:</p>
+<ul>
+<li><strong>California:</strong> state law ensures coverage of behavioral health treatment, including ABA therapy, for autism.</li>
+<li><strong>New York:</strong> policies must cover the screening, diagnosis and treatment of autism spectrum disorder, and the state's insurance regulator has set standards for ABA coverage.</li>
+<li><strong>Texas:</strong> state law requires group health plans to cover autism spectrum disorder.</li>
+</ul>
+<p>These laws have their own limits, and they generally don't apply to <strong>self-insured employer plans</strong>. KFF explains that most state insurance laws, including benefit mandates, don't apply to self-insured ERISA plans. Parity law still does. Ask HR or check your Summary Plan Description to find out how your plan is funded. <a href="/states/">Find your state insurance department</a>.</p>
+<p>For Marketplace plans, "habilitative services," which help you keep, learn or improve skills for daily living, are one of the ten essential health benefit categories. The specific services covered can vary by state. Check your plan's Summary of Benefits and Coverage.</p>
+
+<h2>Medicaid: medically necessary care for children</h2>
+<p>Medicaid's EPSDT benefit covers children and young people under 21. States must cover services that are medically necessary to correct or ameliorate physical or behavioral conditions, even if the service isn't otherwise covered in the state's Medicaid plan. CMS said in 2014 that all children, including children with autism, must get EPSDT screenings, and that coverage is based on individual determinations of medical necessity.</p>
+<p>In August 2026, CMS released a toolkit for states on ABA oversight, citing a 421% increase in Medicaid and CHIP ABA spending between 2021 and 2025. CMS says the toolkit is not a restriction on autism services and does not reduce EPSDT obligations. CMS doesn't require any particular treatment, including ABA, but services commonly provided as part of ABA can be covered. Your state may add prior authorization or provider rules, so expect paperwork.</p>
+<p>If Medicaid denies, reduces or stops ABA, you can appeal and then ask for a state fair hearing. If services are being cut, ask right away whether you can keep them during the appeal. <a href="/guides/medicaid-appeal/">How to appeal a Medicaid denial</a>.</p>
+
+<h2>FEHB and TRICARE</h2>
+<p>Federal employee health plans haven't been allowed to exclude ABA for autism since 2017, though plans may propose a case-managed benefit with prior authorization. TRICARE covers ABA for beneficiaries with autism through its Comprehensive Autism Care Demonstration.</p>
+
+<h2>Common reasons ABA is denied</h2>
+<ul>
+<li><strong>Exclusion or "experimental" label.</strong> Ask whether the same standard is applied to medical treatments. This is where parity arguments are strongest.</li>
+<li><strong>Age limits or hour caps.</strong> Ask what the medical and surgical side of the plan does. The 2024 report to Congress flags autism treatment limits based on age as a type of exclusion regulators look at.</li>
+<li><strong>Prior authorization or missing paperwork.</strong> Often fixable. <a href="/guides/prior-authorization-denial/">What to do about a prior authorization denial</a>.</li>
+<li><strong>Not medically necessary,</strong> or fewer hours approved than requested. Ask for the criteria the reviewer used. <a href="/guides/not-medically-necessary-denial/">How to appeal a medical necessity denial</a>.</li>
+</ul>
+
+<h2>How to appeal</h2>
+<ol>
+<li><strong>Get the reason and the criteria in writing,</strong> including any clinical guideline the plan used. For a parity question, also ask how the plan applies the same kind of limit to medical and surgical care.</li>
+<li><strong>Gather records:</strong> the autism diagnosis and evaluation, the treatment plan with goals and requested hours, progress data, and a letter from the treating clinician explaining why the requested services are needed. <a href="/guides/letter-of-medical-necessity/">What the letter should include</a>.</li>
+<li><strong>File the internal appeal within 180 days</strong> of the denial for job-based and Marketplace plans. For services not yet received, the plan generally must decide within 30 days. <a href="/deadline/">Work out your deadline</a>.</li>
+<li><strong>Ask for external review</strong> if the plan says no again, generally within 4 months. Your insurer is required by law to accept the reviewer's decision. <a href="/guides/external-review/">How external review works</a>.</li>
+<li><strong>Ask for help.</strong> For fully insured plans, contact your <a href="/states/">state insurance department</a>.</li>
+</ol>
+""",
+"faq": [
+("Does insurance have to cover ABA therapy?",
+ "No single federal law requires every plan to cover ABA. But some states require fully insured plans to cover autism treatment, Medicaid must cover medically necessary services for children under 21, and parity law bars plans from limiting autism treatment more strictly than medical care."),
+("Is excluding ABA a parity violation?",
+ "It can be. Federal regulators treat autism as a mental health condition under parity law and have listed ABA exclusions among the impermissible exclusions they found in plans. Whether your plan violates parity depends on how it treats comparable medical benefits."),
+("Do state autism mandates apply to self-funded employer plans?",
+ "Generally no. Most state insurance laws, including benefit mandates, don't apply to self-insured employer plans. Federal parity law still does."),
+("Does Medicaid cover ABA for adults?",
+ "EPSDT's requirement to cover medically necessary services applies to people under 21. Coverage for adults depends on your state's program."),
+],
+"related": ['mental-health-parity-denial', 'medicaid-appeal', 'not-medically-necessary-denial'],
+"sources": ['dol_rtc2024', 'dol_faq39', 'dol_parity_enf', 'dol_mh', 'hcgov_mh', 'cdi_autism', 'nydfs_cl2014_06', 'tdi_parity_2026', 'kff_regulation', 'hcgov_ehb', 'hcgov_habilitative', 'medicaid_epsdt', 'cms_cib_autism', 'cms_aba_toolkit', 'cms_aba_pr', 'cfr_438408_lii', 'cfr_438420', 'opm_cl2016_07', 'tricare_aba', 'hcgov_internal', 'hcgov_external'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'dental-vision-denied-medical-plan',
+"tags": ['reason:not_covered'],
+"reviewed": ('2026-11-30', 'November 30, 2026'),
+"title": 'Dental or Vision Care Denied by Your Medical Plan or Medicare?',
+"h1": 'Dental or vision care denied under your medical plan',
+"desc": "When medical insurance or Medicare pays for dental or eye care, when it doesn't, and how to appeal a denial. Medicare, Marketplace and Medicaid rules.",
+"minutes": 8,
+"short": "<p><strong>Short answer:</strong> Medical plans and Medicare usually don't pay for routine dental care or glasses, so a denial for a cleaning or new frames is often correct. But there are real exceptions. Original Medicare pays for dental care that's <strong>inextricably linked</strong> to certain covered treatments, such as an organ transplant, heart valve replacement or head and neck cancer treatment, and for glasses after cataract surgery. Children's dental and vision care is an essential health benefit, and Medicaid must cover it for children. If your situation fits an exception, appeal and say so.</p>",
+"body": """
+<h2>Original Medicare: dental care</h2>
+<p>In most cases, Medicare doesn't cover dental services like routine cleanings, fillings and tooth extractions, or items like dentures and implants. That's a rule in the law, not a judgment about you, so appealing a routine dental denial usually won't work.</p>
+<p>The exception is dental care that's <strong>inextricably linked to the clinical success</strong> of another Medicare-covered service. CMS lists examples that "could include, but aren't limited to" dental exams and treatment connected with:</p>
+<ul>
+<li>An organ transplant, including stem cell and bone marrow transplants</li>
+<li>Heart valve replacement or valvuloplasty</li>
+<li>Chemotherapy, CAR T-cell therapy, or high-dose bone-modifying drugs</li>
+<li>Medicare-covered treatment of head and neck cancer</li>
+<li>Medicare-covered dialysis for end-stage renal disease</li>
+<li>Reducing a jaw fracture, and ridge reconstruction done at the same time as tumor removal</li>
+</ul>
+<p>Medicare can also cover some dental services you get when you're admitted as a hospital inpatient for a dental procedure, because of your underlying medical condition or the severity of the procedure. For covered Part B dental services, you generally pay 20% of the Medicare-approved amount after the deductible.</p>
+<p><strong>Why these claims get denied:</strong> since July 1, 2025, dental claims for these linked services must carry a <strong>KX modifier</strong> and a diagnosis code showing the medical reason. Ask the dentist's office whether the claim showed the link to your covered treatment, and whether it needs to be corrected and resubmitted. <a href="/guides/billing-coding-error-denial/">How to get a coding error fixed</a>.</p>
+
+<h2>Original Medicare: eye care</h2>
+<ul>
+<li><strong>Glasses:</strong> Medicare doesn't usually cover eyeglasses or contacts. Part B covers one pair of eyeglasses with standard frames (or one set of contacts) after each cataract surgery that implants an intraocular lens.</li>
+<li><strong>Routine eye exams</strong> for prescription glasses aren't covered.</li>
+<li><strong>Diabetic eye exams:</strong> Part B covers an exam for diabetic retinopathy once a year if you have diabetes. It must be done by an eye doctor who's legally allowed to do the test in your state.</li>
+<li><strong>Glaucoma tests:</strong> covered once every 12 months for people at high risk, including people with diabetes or a family history of glaucoma.</li>
+</ul>
+<p>To appeal an Original Medicare denial, follow the instructions and deadline on your Medicare Summary Notice. You generally have 120 days from when you get it. <a href="/guides/original-medicare-appeal/">How Original Medicare appeals work</a>.</p>
+
+<h2>Medicare Advantage extra benefits</h2>
+<p>Most people in Medicare Advantage are in plans that offer some dental and vision benefits beyond Original Medicare. KFF found that in 2026, more than 99% of people in individual Medicare Advantage plans were in a plan offering eye exams and/or glasses, and 98% were in a plan offering dental care. But these benefits have limits: some cover only preventive dental care, many have annual dollar caps or limits on the number of services, and some require network dentists. Ask for the plan's benefit limits in writing before treatment. If a service is denied, you can appeal through the plan. <a href="/guides/medicare-advantage-appeal/">How to appeal a Medicare Advantage denial</a>.</p>
+
+<h2>Marketplace and individual plans</h2>
+<p>Dental and vision care for <strong>children</strong> are essential health benefits. All Marketplace plans include vision coverage for children. Pediatric dental coverage may come in the health plan or through a separate dental plan. <strong>Adult</strong> dental and vision coverage aren't essential health benefits, so many medical plans don't include them.</p>
+
+<h2>Medicaid and CHIP</h2>
+<p>Medicaid covers dental services for all child enrollees through the EPSDT benefit for people under 21. EPSDT vision services include treatment, including eyeglasses, and glasses that are lost, broken or stolen must be replaced. For adults, states choose whether to provide dental benefits, and there are no minimum requirements. If Medicaid denies care for a child, ask for the reason in writing and appeal. <a href="/guides/medicaid-appeal/">How to appeal a Medicaid denial</a>.</p>
+
+<h2>Job-based plans and state rules</h2>
+<p>Whether a medical plan pays for dental or eye care depends on the plan's terms. Some states also have specific rules. Oklahoma, for example, requires certain health plans with hospital benefits to cover anesthesia and hospital or surgery center charges for medically necessary dental procedures for people who are severely disabled or children 8 and under who need hospitalization or general anesthesia for dental care. Rules like this vary by state, and most state insurance laws, including benefit mandates, don't apply to self-insured employer plans. Check with your <a href="/states/">state insurance department</a>.</p>
+
+<h2>How to appeal</h2>
+<ol>
+<li><strong>Find out which plan denied it,</strong> medical or dental, and the exact reason. Routine-care exclusions are hard to overturn; a denial that missed the medical reason is not.</li>
+<li><strong>Connect the care to a medical condition.</strong> Ask the treating doctor (the transplant team, cardiologist, oncologist or eye surgeon) for a short letter explaining why the dental or eye care is needed for your covered treatment to succeed. <a href="/guides/letter-of-medical-necessity/">What the letter should include</a>.</li>
+<li><strong>Check the claim coding</strong> with the provider, and ask whether a corrected claim is an option before you appeal.</li>
+<li><strong>Appeal on time.</strong> Private plans: within 180 days of the denial notice. Original Medicare: by the date on your Medicare Summary Notice. <a href="/deadline/">Work out your deadline</a>.</li>
+<li><strong>Ask for external review</strong> if a private plan says no again and the denial involved medical judgment, generally within 4 months. <a href="/guides/external-review/">How external review works</a>.</li>
+</ol>
+""",
+"faq": [
+("Does Medicare ever pay for dental work?",
+ "Yes, in limited cases. Medicare pays for dental services inextricably linked to certain covered treatments, such as an organ transplant, heart valve replacement, head and neck cancer treatment or dialysis, and for some services when you're admitted to the hospital for a dental procedure."),
+("Does Medicare pay for glasses after cataract surgery?",
+ "Yes. Part B covers one pair of eyeglasses with standard frames, or one set of contact lenses, after each cataract surgery that implants an intraocular lens."),
+("Do Marketplace plans cover dental and vision?",
+ "For children, yes: they're essential health benefits. Adult dental and vision coverage aren't essential health benefits, so many plans don't include them."),
+("Does Medicaid cover dental care for adults?",
+ "It depends on your state. Medicaid must cover dental care for children under 21, but states choose whether to cover adult dental care."),
+],
+"related": ['not-covered-denial', 'original-medicare-appeal', 'billing-coding-error-denial'],
+"sources": ['medicare_dental', 'cms_dental', 'cfr_41115_ecfr', 'cms_pfs2025', 'medicare_notcovered', 'medicare_cataract', 'medicare_diabetic_eye', 'medicare_glaucoma', 'kff_ma2026', 'hcgov_dental', 'hcgov_ehb', 'hcgov_vision', 'medicaid_dental', 'medicaid_epsdt', 'epsdt_guide', 'oid_dental', 'kff_regulation', 'cms_redet', 'hcgov_internal', 'hcgov_external'],
 },
 ]
