@@ -397,6 +397,42 @@ SRC = {
                         'https://www.medicaid.gov/medicaid/benefits/dental-care'),
     "oid_dental": ('Oklahoma Insurance Department: Medically Necessary Dental Procedure for Disabled or Minors (Bulletin, Jan. 2010)',
                    'https://www.oid.ok.gov/wp-content/uploads/2019/10/Medically-Necessary-Dental-Procedure-for-Minors.pdf'),
+    "cfr_405910": ('42 CFR 405.910 (appointed representatives in Medicare appeals)',
+                   'https://www.law.cornell.edu/cfr/text/42/405.910'),
+    "medicare_forms_appeals": ('Medicare.gov: Appeals forms',
+                               'https://www.medicare.gov/basics/forms-publications-mailings/forms/appeals'),
+    "omha_rep": ('HHS Office of Medicare Hearings and Appeals: Your right to representation',
+                 'https://hhs.gov/about/agencies/omha/filing-an-appeal/your-right-to-representation/index.html'),
+    "medicare_someone": ('Medicare.gov: Can someone file an appeal for me?',
+                         'https://medicare.gov/claims-appeals/file-an-appeal/can-someone-file-an-appeal-for-me'),
+    "cms_cd_guidance2026": ('CMS: Parts C & D Enrollee Grievances, Organization/Coverage Determinations, and Appeals Guidance (2026)',
+                            'https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/CMS/medicare-managed-care-and-part-d-appeals-guidance-2026-final-508v.pdf'),
+    "cfr_438402_lii": ('42 CFR 438.402 (Medicaid managed care grievances and appeals: who may file)',
+                       'https://www.law.cornell.edu/cfr/text/42/438.402'),
+    "cfr_438404": ('42 CFR 438.404 (Medicaid notice of adverse benefit determination)',
+                   'https://www.law.cornell.edu/cfr/text/42/438.404'),
+    "cfr_438406": ('42 CFR 438.406 (Medicaid handling of grievances and appeals, including the case file)',
+                   'https://www.law.cornell.edu/cfr/text/42/438.406'),
+    "hhs_access": ('HHS: Your Rights Under HIPAA to Access Your Health Information',
+                   'https://www.hhs.gov/hipaa/for-individuals/right-to-access/'),
+    "medicare_plan_complaints": ('Medicare.gov: Filing complaints about your health or drug plan',
+                                 'https://Medicare.gov/claims-appeals/file-a-complaint-grievance/filing-complaints-about-your-health-or-drug-plan'),
+    "cms_ma_grievances": ('CMS: Grievances (Medicare health plans)',
+                          'https://cms.gov/medicare/appeals-grievances/managed-care/grievances'),
+    "cms_mbo": ('CMS: Medicare Beneficiary Ombudsman',
+                'https://www.cms.gov/Center/Special-Topic/Ombudsman/Medicare-Beneficiary-Ombudsman-Home'),
+    "tdi_complaint": ('Texas Department of Insurance: How to file a health insurance complaint',
+                      'https://tdi.texas.gov/consumer/file-health-cmplnt.html'),
+    "tdi_process": ('Texas Department of Insurance: Consumer complaint process',
+                    'https://tdi.texas.gov/insured/documents/consumer-complaint-process.pdf'),
+    "tdi_notreg": ("Texas Department of Insurance: Getting help with a health plan TDI doesn't regulate",
+                   'https://tdi.texas.gov/consumer/getting-help-with-a-health-plan-that-tdi-doesnt-regulate.html'),
+    "dmhc_plan_first": ('California Department of Managed Health Care: How to file a complaint with your health plan',
+                        'https://dmhc.ca.gov/file-a-complaint/contact-your-health-plan.aspx'),
+    "wa_oic_complaints": ('Washington Office of the Insurance Commissioner: Consumer complaint center FAQ',
+                          'https://insurance.wa.gov/consumer-complaint-center-faq'),
+    "hcgov_help": ('HealthCare.gov: How can I get consumer help if I have insurance?',
+                   'https://healthcare.gov/how-can-i-get-consumer-help-if-i-have-insurance'),
 }
 
 # hub tags: plan:<id> or reason:<id> or start
@@ -454,6 +490,8 @@ ARTICLES = [
 
 <h2>Step 6: If the plan says no again</h2>
 <p>Most plans have a next level. For Marketplace and many job-based plans, that's an <a href="/guides/external-review/">independent external review</a>, where reviewers outside your insurance company decide. In Medicare Advantage, a denial of a medical service that the plan upholds is sent on to an independent reviewer automatically. For <a href="/guides/prescription-drug-denial/">prescription drugs</a>, you have to request it yourself. <a href="/states/">Find your state's program</a>.</p>
+<p>Helping a parent, spouse or friend? See <a href="/guides/appeal-for-a-family-member/">appealing for a family member</a>.</p>
+<p>Want to see exactly what the plan relied on? See <a href="/guides/request-claim-file-and-criteria/">how to request your claim file and the criteria</a>.</p>
 """,
 "faq": [
 ("How long do I have to appeal a health insurance denial?",
@@ -504,6 +542,7 @@ ARTICLES = [
 <li><strong>Who decided.</strong> Some letters say a physician reviewer made the decision. That helps you ask for a reviewer in the same specialty on appeal.</li>
 <li><strong>Urgent language.</strong> If you're in ongoing treatment, ask for an expedited (72-hour) appeal.</li>
 </ul>
+<p>Want to see exactly what the plan relied on? See <a href="/guides/request-claim-file-and-criteria/">how to request your claim file and the criteria</a>.</p>
 """,
 "faq": [
 ("What does CO mean on a denial?",
@@ -553,6 +592,7 @@ ARTICLES = [
 
 <h2>Free help</h2>
 <p>Your State Health Insurance Assistance Program (SHIP) gives free, unbiased Medicare counseling and can help with appeals.</p>
+<p>Helping a parent, spouse or friend? See <a href="/guides/appeal-for-a-family-member/">appealing for a family member</a>.</p>
 """,
 "faq": [
 ("How long does Medicare Advantage have to answer an appeal?",
@@ -599,6 +639,7 @@ ARTICLES = [
 <h2>Free help</h2>
 <p>Your State Health Insurance Assistance Program (SHIP) offers free, one-on-one Medicare counseling.</p>
 <p>Being discharged from the hospital or a skilled nursing facility? That uses a different, faster process: see <a href="/guides/hospital-discharge-appeal/">hospital discharge appeals</a> and <a href="/guides/skilled-nursing-facility-denial/">skilled nursing facility stays cut short</a>. Medical equipment denied? See <a href="/guides/durable-medical-equipment-denial/">durable medical equipment denials</a>.</p>
+<p>Helping a parent, spouse or friend? See <a href="/guides/appeal-for-a-family-member/">appealing for a family member</a>.</p>
 """,
 "faq": [
 ("How long do I have to appeal an Original Medicare claim?",
@@ -685,6 +726,7 @@ ARTICLES = [
 <li>For coverage disputes, the page of the Summary Plan Description (SPD) that supports you. <a href="/guides/not-covered-denial/">How to answer a "not covered" denial</a>.</li>
 <li>For medical necessity, your doctor's letter and records.</li>
 </ul>
+<p>Think the plan isn't following the rules? See <a href="/guides/state-insurance-department-complaint/">how to file a complaint with your state insurance department</a>.</p>
 """,
 "faq": [
 ("How long do I have to appeal an employer health plan denial?",
@@ -724,6 +766,7 @@ ARTICLES = [
 
 <h2>Free help</h2>
 <p>Your state's Medicaid ombudsman or legal aid office can often help for free. The number is usually on your plan's notice.</p>
+<p>Helping a parent, spouse or friend? See <a href="/guides/appeal-for-a-family-member/">appealing for a family member</a>.</p>
 """,
 "faq": [
 ("How long do I have to appeal a Medicaid denial?",
@@ -812,6 +855,7 @@ ARTICLES = [
 <p>Medical necessity denials are exactly what <a href="/guides/external-review/">independent external review</a> is for. In Medicare Advantage, the plan sends upheld denials of medical services to an independent reviewer automatically.</p>
 <p>Denied mental health or substance use treatment? See <a href="/guides/mental-health-parity-denial/">how to use parity rules</a>.</p>
 <p>Denied physical therapy or home health care? See <a href="/guides/physical-therapy-denial/">physical therapy denials</a> and <a href="/guides/home-health-care-denial/">home health care denials</a>.</p>
+<p>Want to see exactly what the plan relied on? See <a href="/guides/request-claim-file-and-criteria/">how to request your claim file and the criteria</a>.</p>
 """,
 "faq": [
 ("What is a letter of medical necessity?",
@@ -949,6 +993,7 @@ ARTICLES = [
 <li>Your internal appeal and everything you sent with it.</li>
 <li>Your doctor's letter of medical necessity, if you have one. New evidence can help.</li>
 </ul>
+<p>Think the plan isn't following the rules? See <a href="/guides/state-insurance-department-complaint/">how to file a complaint with your state insurance department</a>.</p>
 """,
 "faq": [
 ("Is external review free?",
@@ -2518,5 +2563,251 @@ ARTICLES = [
 ],
 "related": ['not-covered-denial', 'original-medicare-appeal', 'billing-coding-error-denial'],
 "sources": ['medicare_dental', 'cms_dental', 'cfr_41115_ecfr', 'cms_pfs2025', 'medicare_notcovered', 'medicare_cataract', 'medicare_diabetic_eye', 'medicare_glaucoma', 'kff_ma2026', 'hcgov_dental', 'hcgov_ehb', 'hcgov_vision', 'medicaid_dental', 'medicaid_epsdt', 'epsdt_guide', 'oid_dental', 'kff_regulation', 'cms_redet', 'hcgov_internal', 'hcgov_external'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'appeal-for-a-family-member',
+"tags": ['start'],
+"reviewed": ('2026-12-07', 'December 7, 2026'),
+"title": 'Appealing a Denial for a Family Member: Authorized Representative Forms',
+"h1": 'Appealing for a family member: authorized representative forms',
+"desc": "How to appeal a health insurance denial for a parent, spouse or friend: the Medicare CMS-1696 form, job-based and Marketplace plan rules, Medicaid, and when a doctor can act.",
+"minutes": 7,
+"short": "<p><strong>Short answer:</strong> You can usually appeal for someone else, but the plan needs proof that you're allowed to. For Medicare (including Medicare Advantage and drug plans), that's <strong>form CMS-1696</strong> or a written statement with the same information, signed by both of you. It's generally valid for <strong>1 year</strong>. Job-based and Marketplace plans must let an authorized representative act and can ask you to use their own form. Medicaid plans allow it where state law permits, with the enrollee's written consent. Get the paperwork in early so it doesn't hold up the appeal.</p>",
+"body": """
+<h2>Why plans ask for a form</h2>
+<p>The appeal rules for every type of plan allow someone else to act for the patient. They also let the plan check that the person really has that authority. So if you're helping a parent, spouse, adult child or friend, expect to be asked for a signed form or legal papers before the plan will treat you as their representative.</p>
+<p>The person you're helping usually signs the form too. If they can't, because of illness or dementia for example, see <a href="#legal-authority">legal authority</a> below.</p>
+
+<h2>Medicare: form CMS-1696</h2>
+<p>Medicare's Appointment of Representative form, <strong>CMS-1696</strong>, is how a person with Medicare gives "another person legal permission to help you file an appeal." CMS guidance for Medicare Advantage and Part D drug plans also says the enrollee submits form CMS-1696 or an equivalent written notice. A representative can be "any individual appointed by the enrollee," such as a relative, friend, advocate or attorney.</p>
+<p>You don't have to use the form, but a written appointment has to include the same things. Under Medicare's rules it must:</p>
+<ul>
+<li>Be in writing, and be <strong>signed and dated by both</strong> the person with Medicare and the representative.</li>
+<li>Say that the person is appointing the representative to act for them, and authorize release of their health information.</li>
+<li>Explain the purpose and scope of the representation.</li>
+<li>List both people's names, phone numbers and addresses, and the person's Medicare number.</li>
+<li>Give the representative's professional status or relationship to the person.</li>
+<li>Be filed with the office handling the decision or appeal. The simplest way is to send it with the appeal request.</li>
+</ul>
+<p><strong>How long it lasts:</strong> unless it's revoked, an appointment is valid for 1 year from the date both people sign. Once it's filed with an appeal, it covers that appeal for as long as the appeal lasts.</p>
+<p><strong>Doctors and providers:</strong> in Medicare Advantage, the enrollee's treating physician can ask for a reconsideration on the enrollee's behalf, and for Part D drugs, the prescriber can ask for a redetermination. In Original Medicare appeals, a provider or supplier that furnished the items or services can also be appointed as your representative, but may not charge you any fee for representing you. If you'd rather transfer your appeal rights to your provider or supplier so they can file the appeal, Original Medicare has a separate form, Transfer of Appeal Rights (CMS-20031).</p>
+<p>Your State Health Insurance Assistance Program (SHIP) offers free, personalized counseling for people with Medicare. <a href="/guides/original-medicare-appeal/">How Original Medicare appeals work</a> · <a href="/guides/medicare-advantage-appeal/">Medicare Advantage appeals</a>.</p>
+
+<h2>Job-based plans</h2>
+<p>Federal claims rules for job-based plans say the claims procedures can't stop an <strong>authorized representative</strong> from acting for the person who filed the claim. The plan can set reasonable procedures to check that someone is authorized, such as requiring its own form. Ask the plan or HR for it, or check the Summary Plan Description.</p>
+<p>A few points from the Department of Labor's answers on these rules:</p>
+<ul>
+<li><strong>Urgent care:</strong> for an urgent care claim, the plan must let a health care professional with knowledge of the person's medical condition act as their authorized representative, whatever the plan's usual procedures. <a href="/guides/urgent-expedited-appeal/">How urgent appeals work</a>.</li>
+<li><strong>Assignment of benefits isn't the same thing.</strong> Signing a form so the plan pays your doctor directly generally doesn't make the doctor your representative for an appeal.</li>
+<li><strong>Notices go to the representative.</strong> If the person clearly names a representative to act and receive notices for them, the plan should generally send notices to the representative unless the person directs otherwise. If you want copies too, say so in writing.</li>
+</ul>
+<p><a href="/guides/employer-plan-appeal/">How to appeal a job-based plan</a>.</p>
+
+<h2>Marketplace and individual plans</h2>
+<p>The federal rule for internal appeals and external review in Marketplace and other individual plans says that references to the "claimant" include the claimant's authorized representative. As with job-based plans, ask the insurer for its authorized representative form and send it with the appeal. <a href="/guides/aca-marketplace-appeal/">How to appeal a Marketplace plan</a>.</p>
+
+<h2>Medicaid</h2>
+<p>In Medicaid managed care, if state law permits and with the enrollee's <strong>written consent</strong>, a provider or an authorized representative can request an appeal, file a grievance, or request a state fair hearing for the enrollee. One exception: providers can't request that benefits continue during the appeal. Your state Medicaid agency or the plan can tell you which form to use. <a href="/guides/medicaid-appeal/">How to appeal a Medicaid denial</a>.</p>
+
+<h2 id="legal-authority">If the person can't sign</h2>
+<p>For Medicare appeals, HHS's Office of Medicare Hearings and Appeals says certain people can bring an appeal on someone's behalf under state or other applicable law, such as a court-appointed guardian, a person with durable power of attorney, a health care proxy, or a person designated under a state's health care consent statute. If that's you, send a copy of the document that gives you authority along with the appeal. For other plans, ask what the plan accepts; rules on guardianship and powers of attorney come from state law.</p>
+
+<h2>Steps to appeal for someone else</h2>
+<ol>
+<li><strong>Find the deadline first.</strong> Paperwork about who's representing whom shouldn't make you miss it. <a href="/deadline/">Work out the deadline</a>.</li>
+<li><strong>Get the right form:</strong> CMS-1696 for Medicare, or the plan's own authorized representative form for job-based, Marketplace and Medicaid plans. If you have a power of attorney or guardianship order, copy it.</li>
+<li><strong>Sign it together</strong> if the person can sign, and date it.</li>
+<li><strong>Send the form with the appeal,</strong> to the address on the denial letter. Keep copies of everything and note the date you sent it.</li>
+<li><strong>Ask for copies of the claim file and criteria</strong> as the representative. <a href="/guides/request-claim-file-and-criteria/">How to request the claim file</a>.</li>
+<li><strong>Follow up by phone</strong> a week or two later to confirm the plan has the form on file.</li>
+</ol>
+""",
+"faq": [
+("Can I appeal a Medicare denial for my parent?",
+ "Yes, if your parent appoints you. Use form CMS-1696 or a written statement with the same information, signed and dated by both of you. It's valid for 1 year unless revoked. If your parent can't sign, a guardian, a person with durable power of attorney or a health care proxy may be able to act under state law."),
+("How long is a Medicare appointment of representative valid?",
+ "One year from the date both people sign it, unless it's revoked. Once filed with an appeal, it covers that appeal for as long as the appeal lasts."),
+("Can my doctor appeal for me?",
+ "Often, yes. In Medicare Advantage, your treating physician can request a reconsideration for you. In job-based plans, a health care professional who knows your condition must be allowed to act for you on an urgent care claim. For other appeals, your doctor can be appointed as your representative."),
+("Does an assignment of benefits let my provider appeal for me?",
+ "Generally not. For job-based plans, the Department of Labor says an assignment of benefits typically isn't a grant of authority to act on your behalf."),
+],
+"related": ['how-to-appeal-a-health-insurance-denial', 'request-claim-file-and-criteria', 'original-medicare-appeal'],
+"sources": ['medicare_forms_appeals', 'medicare_someone', 'cfr_405910', 'cms_cd_guidance2026', 'cms_partc', 'omha_rep', 'ship', 'erisa_lii', 'dol_claims_faq', 'cfr_147136', 'cfr_438402_lii'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'request-claim-file-and-criteria',
+"tags": ['start'],
+"reviewed": ('2026-12-07', 'December 7, 2026'),
+"title": 'How to Request Your Claim File and the Criteria Your Insurer Used',
+"h1": 'How to request your claim file and the criteria the plan used',
+"desc": "You have a right to see what your insurer relied on to deny you. What to ask for, what job-based, Marketplace, Medicare Advantage and Medicaid plans must give you, and a sample request.",
+"minutes": 8,
+"short": "<p><strong>Short answer:</strong> Ask the plan, in writing, for a copy of your <strong>claim file</strong> and the <strong>guideline or criteria</strong> it used. Job-based and Marketplace plans must give you documents relevant to your claim free of charge on request. Medicaid plans must give you your case file free and in time to use it. Medicare Advantage plans that use their own internal coverage criteria must make them publicly accessible, and must give you your case file on request, though they may charge a reasonable copying fee. Then compare the criteria with your medical records: the gap is what your appeal has to fill.</p>",
+"body": """
+<h2>Why it's worth asking</h2>
+<p>A denial letter tells you the plan's conclusion. The claim file and criteria show how it got there: which guideline it applied, which records the reviewer saw, and what it thought was missing. With that in hand, you and your doctor can answer the actual reason instead of guessing. <a href="/guides/how-to-read-a-denial-letter/">How to read your denial letter</a>.</p>
+
+<h2>What to ask for</h2>
+<ul>
+<li><strong>The complete claim file</strong> (or "case file"), including the medical records the plan has.</li>
+<li><strong>The specific rule, guideline, protocol or criteria</strong> the plan relied on.</li>
+<li><strong>The clinical reasoning</strong> for a medical necessity or "experimental" denial.</li>
+<li><strong>The diagnosis and treatment codes</strong> on the claim and what they mean.</li>
+<li><strong>The names of any medical experts</strong> the plan consulted (for job-based plans).</li>
+<li><strong>Any new evidence or new reasons</strong> the plan relies on during the appeal.</li>
+</ul>
+
+<h2>Job-based plans</h2>
+<p>Federal claims rules give you the right, <strong>on request and free of charge</strong>, to reasonable access to and copies of all documents, records and other information relevant to your claim. "Relevant" is broad. It includes anything relied on, submitted or generated in making the decision. For group health plans, it also includes any statement of plan policy or guidance about the denied treatment, whether or not the plan relied on it.</p>
+<ul>
+<li><strong>Criteria:</strong> if the plan relied on an internal rule, guideline, protocol or similar criterion, the denial must either give it to you or say it was used and that a free copy is available on request. For a medical necessity or "experimental" denial, the plan must explain its scientific or clinical judgment, or say that explanation is free on request.</li>
+<li><strong>Experts:</strong> the plan must identify medical experts whose advice it got about your claim. The Department of Labor says the plan must provide the identity of any such experts when you ask, and that just naming the company that employs the expert isn't enough.</li>
+<li><strong>Medical records:</strong> the Department of Labor says your medical records connected to the claim would have to be provided if you ask.</li>
+<li><strong>Limits:</strong> the plan has to share the criteria, not other people's claim files.</li>
+</ul>
+<p><a href="/guides/employer-plan-appeal/">How to appeal a job-based plan</a>.</p>
+
+<h2>Job-based and Marketplace plans under the ACA</h2>
+<p>For job-based plans that aren't "grandfathered," and for Marketplace and other individual plans, federal rules add more:</p>
+<ul>
+<li>The plan must let you <strong>review the claim file</strong> and present evidence and testimony.</li>
+<li>If the plan considers <strong>new or additional evidence</strong>, or plans to deny on a <strong>new or additional rationale</strong>, it must give it to you free of charge, before the final decision, so you have a chance to respond.</li>
+<li>The plan must tell you that the <strong>diagnosis and treatment codes</strong> and their meanings are available on request, and provide them as soon as practicable when you ask. A request for codes isn't treated as an appeal or a request for external review.</li>
+</ul>
+<p><a href="/guides/aca-marketplace-appeal/">How to appeal a Marketplace plan</a>.</p>
+
+<h2>Medicare Advantage</h2>
+<ul>
+<li><strong>Coverage criteria are public.</strong> When a Medicare Advantage plan uses its own internal coverage criteria for medical necessity decisions, it must make them publicly accessible, along with a summary of the evidence considered, a list of the sources of that evidence, and an explanation of the rationale. Look on the plan's website or ask the plan where they're posted.</li>
+<li><strong>Your case file:</strong> CMS guidance says you can request a copy of your case file at any point during the appeals process. The plan may charge a reasonable amount for copying and mailing it. When you ask, the plan must tell you the per-page copying cost and estimate the total.</li>
+<li><strong>Prior authorization denials:</strong> under a CMS rule (CMS-0057-F), Medicare Advantage plans, Medicaid and CHIP, and Qualified Health Plans on the federal Marketplace generally must give a specific reason when they deny a prior authorization request, beginning in 2026. This doesn't apply to prior authorization decisions for drugs.</li>
+</ul>
+<p><a href="/guides/medicare-advantage-appeal/">How to appeal a Medicare Advantage denial</a>.</p>
+
+<h2>Medicaid</h2>
+<p>A Medicaid managed care plan's denial notice must explain your right to receive, upon request and free of charge, copies of the documents and other information relevant to the decision. That includes medical necessity criteria. During the appeal, the plan must give you and your representative your case file, including medical records and any new or additional evidence considered, relied upon or generated in connection with the appeal. It must be free of charge and provided sufficiently in advance of the decision deadline. <a href="/guides/medicaid-appeal/">How to appeal a Medicaid denial</a>.</p>
+
+<h2>Your records from your doctor</h2>
+<p>The plan's file may not have everything. Under HIPAA, you have the right to see and get copies of your health information from your doctor. Your doctor can charge a reasonable fee for copies, but you can't be denied access because you haven't paid your medical bill. Ask for the visit notes, test results and any records that show what's been tried before.</p>
+
+<h2>Sample request</h2>
+<p>Send this in writing (mail, fax, or the plan's portal) and keep a copy:</p>
+<blockquote><p>Re: [Member name], member ID [number], claim or reference number [number], denial dated [date].</p>
+<p>I am requesting, free of charge, copies of all documents, records and other information relevant to this claim, including: the complete claim file and the medical records you reviewed; the specific rule, guideline, protocol or criteria relied on in making the decision; the explanation of any scientific or clinical judgment; the diagnosis and treatment codes and their meanings; and the identity of any medical experts whose advice was obtained. Please also send me any new or additional evidence or rationale considered during my appeal.</p>
+<p>[Name, address, phone, signature, date]</p></blockquote>
+<p>If you're asking for someone else, include your authorized representative form. <a href="/guides/appeal-for-a-family-member/">Appealing for a family member</a>.</p>
+
+<h2>Using what you get</h2>
+<ol>
+<li><strong>Keep your deadline in view.</strong> Ask early, and don't let waiting for documents push you past it. <a href="/deadline/">Work out your deadline</a>.</li>
+<li><strong>Compare the criteria with your records,</strong> line by line. Note each requirement the plan says you didn't meet.</li>
+<li><strong>Give the criteria to your doctor</strong> and ask for a letter that addresses each one. <a href="/guides/letter-of-medical-necessity/">What the letter should include</a>.</li>
+<li><strong>Check the codes.</strong> A wrong diagnosis or procedure code can cause a denial that a corrected claim fixes. <a href="/guides/billing-coding-error-denial/">Coding and billing errors</a>.</li>
+<li><strong>If the plan won't provide the documents,</strong> mention it in your appeal and, for fully insured plans, contact your <a href="/states/">state insurance department</a>. <a href="/guides/state-insurance-department-complaint/">How to file a complaint</a>.</li>
+</ol>
+""",
+"faq": [
+("Do I have to pay for a copy of my claim file?",
+ "For job-based and Marketplace plans, relevant documents must be provided free of charge on request, and Medicaid plans must provide the case file free of charge. Medicare Advantage plans may charge a reasonable amount for copying and mailing, and must tell you the cost first."),
+("Can I see the guideline my insurer used to deny me?",
+ "Yes. Job-based and Marketplace plans must give you the rule, guideline or criteria they relied on, or tell you a free copy is available on request. Medicaid plans must provide medical necessity criteria on request, and Medicare Advantage plans that use their own internal coverage criteria must make them publicly accessible."),
+("Can I find out who reviewed my claim?",
+ "For job-based plans, the plan must identify medical experts whose advice it obtained when you ask. Naming only the company that employs the expert isn't enough."),
+("Does asking for my claim file extend my appeal deadline?",
+ "Don't count on it. Ask for the file as early as you can and keep track of your appeal deadline."),
+],
+"related": ['how-to-read-a-denial-letter', 'not-medically-necessary-denial', 'letter-of-medical-necessity'],
+"sources": ['erisa_lii', 'dol_claims_faq', 'cfr_147136', 'cfr_422101', 'cms_cd_guidance2026', 'cms_0057', 'cfr_438404', 'cfr_438406', 'hhs_access'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'state-insurance-department-complaint',
+"tags": ['start'],
+"reviewed": ('2026-12-07', 'December 7, 2026'),
+"title": 'How to File a Complaint With Your State Insurance Department',
+"h1": 'How to file a complaint with your state insurance department',
+"desc": "When a complaint to your state insurance regulator helps with a health insurance problem, what it can and can't do, where to go instead for self-funded, Medicare and Medicaid plans, and what to send.",
+"minutes": 8,
+"short": "<p><strong>Short answer:</strong> A complaint asks the government agency that regulates your insurer to look into how it handled your claim. It's separate from an appeal and doesn't replace it. State insurance departments generally oversee plans they regulate, such as individual and Marketplace plans and fully insured job-based plans. They can't decide whether your treatment is medically necessary. Self-funded job-based plans go to the U.S. Department of Labor, and Medicare and Medicaid have their own complaint routes.</p>",
+"body": """
+<h2>Complaint, appeal or external review?</h2>
+<ul>
+<li><strong>Appeal:</strong> asks the plan to change its decision about paying for or covering care. This is the main way to get a denial reversed. <a href="/guides/how-to-appeal-a-health-insurance-denial/">How to appeal</a>.</li>
+<li><strong>External review:</strong> asks an independent reviewer to decide a denial based on medical judgment after the plan's final no. <a href="/guides/external-review/">How external review works</a>.</li>
+<li><strong>Complaint to a regulator:</strong> asks the agency that oversees the plan to look into whether it followed the rules, for example on how it handled your claim or appeal.</li>
+</ul>
+<p>You can do more than one. Don't count on a complaint to pause your appeal deadline, so keep the appeal moving. <a href="/deadline/">Check your appeal deadline</a>.</p>
+
+<h2>Who regulates your plan</h2>
+<p>Where to complain depends on the type of plan, not the name of the insurance company on the card.</p>
+<ul>
+<li><strong>Individual and Marketplace plans, and fully insured job-based plans:</strong> your state's insurance regulator. Texas, for example, says you can file a complaint with the Texas Department of Insurance if your ID card has "TDI" or "DOI" on it.</li>
+<li><strong>Self-funded job-based plans:</strong> most state insurance laws don't apply to self-insured employer plans. HealthCare.gov says that for job-based plans you can contact the U.S. Department of Labor's Employee Benefits Security Administration at askebsa.dol.gov or 1-866-444-3272. To find out how your plan is funded, Texas suggests checking your plan documents or asking the benefits administrator at work.</li>
+<li><strong>Medicare and Medicare Advantage:</strong> your plan and Medicare. See below.</li>
+<li><strong>Medicaid:</strong> your Medicaid plan and your state Medicaid agency. See below.</li>
+<li><strong>Federal employees and military service members:</strong> Texas, for example, points federal employees to the U.S. Office of Personnel Management and military service members to TRICARE.</li>
+</ul>
+<p>Many states also run Consumer Assistance Programs that help with problems or questions about health insurance. HealthCare.gov links to them; if your state has none, it lists your state's Department of Insurance.</p>
+
+<h2>What a state insurance department can and can't do</h2>
+<p>Washington's insurance commissioner, for example, says it investigates thousands of complaints each year, helps settle disagreements and enforces insurance laws. But there are limits. The Texas Department of Insurance says:</p>
+<ul>
+<li>It can't decide whether a treatment or service is medically necessary.</li>
+<li>It can't force a company to pay a claim if the company didn't violate the law.</li>
+<li>It doesn't handle complaints about doctors and other providers; those go to the agency that licenses the provider.</li>
+</ul>
+<p>So a complaint is strongest when the problem is about process or the law, and a medical necessity disagreement usually belongs in an appeal and then external review. For plans your state regulates, external review usually follows your state's process. <a href="/states/">Find your state's external review program</a>.</p>
+
+<h2>When a complaint can help</h2>
+<p>Situations where it's often worth contacting the regulator include:</p>
+<ul>
+<li>The plan didn't decide your appeal by the deadline it's supposed to meet, or won't tell you its status.</li>
+<li>You didn't get a written reason for the denial, or the plan won't send the documents and criteria you asked for.</li>
+<li>The plan keeps losing your paperwork or gives you conflicting answers.</li>
+<li>You think the plan isn't following a state law, such as a state coverage requirement or claim payment rule.</li>
+</ul>
+<p>Describe what happened and let the agency decide whether a rule was broken.</p>
+
+<h2>What happens after you file: two examples</h2>
+<p><strong>Texas:</strong> the department sends your letter, complaint and supporting documents to the insurance company. The company has 15 days to respond or ask for a 10-day extension. A specialist then reviews the complaint and the company's response, the responses are sent to you, and the case is closed or escalated. Texas says the process takes 30 to 40 days on average. You'll need to sign a consent form so the department can share your information with the company.</p>
+<p><strong>California:</strong> if your plan is regulated by the California Department of Managed Health Care, you usually must first file a grievance with your health plan and take part in its process for 30 days before contacting the department. You can go to the department right away if there's an immediate threat to your health, or if the plan denied care as experimental or investigational. The department's number is 1-888-466-2219.</p>
+<p>Other states have their own steps. Your state insurance department's website will explain them.</p>
+
+<h2>Medicare complaints</h2>
+<ul>
+<li><strong>Complaint or appeal?</strong> Medicare.gov says to file a complaint if you have a problem with the quality of care you got, and an appeal if a plan refuses to cover a service, supply or prescription.</li>
+<li><strong>Grievances with your plan:</strong> a grievance is a complaint about how a Medicare health plan operates, such as trouble getting an appointment. File it no later than 60 days after the event. The plan must respond within 30 days, and it can extend that by up to 14 days if that's in your interest. Some grievances, such as a plan refusing to speed up a decision, get a response within 24 hours.</li>
+<li><strong>Medicare itself:</strong> use the Medicare Complaint Form, or call 1-800-MEDICARE (1-800-633-4227; TTY 1-877-486-2048). If your problem still isn't resolved, you can ask a 1-800-MEDICARE representative to send your complaint to the Medicare Beneficiary Ombudsman.</li>
+<li><strong>Free help:</strong> your State Health Insurance Assistance Program (SHIP) gives free, personalized counseling.</li>
+</ul>
+
+<h2>Medicaid complaints</h2>
+<p>In Medicaid managed care, you can file a grievance with your plan <strong>at any time</strong>, orally or in writing. Depending on your state, a grievance may go to the state or to the plan. To challenge a denial, file an appeal and then ask for a state fair hearing. <a href="/guides/medicaid-appeal/">How to appeal a Medicaid denial</a>.</p>
+
+<h2>How to file a strong complaint</h2>
+<ol>
+<li><strong>Confirm who regulates your plan</strong> using the list above.</li>
+<li><strong>Keep it short and factual:</strong> what happened, when, who you spoke with, and what you want the regulator to look into.</li>
+<li><strong>Attach copies, not originals:</strong> your ID card (front), the denial letter, your appeal and any replies, and a timeline of calls and letters.</li>
+<li><strong>Sign any consent form</strong> the agency asks for, so it can share your information with the plan.</li>
+<li><strong>Keep appealing</strong> while the complaint is open, and save every response you get.</li>
+</ol>
+<p>If you need the plan's documents for either step, ask for them in writing. <a href="/guides/request-claim-file-and-criteria/">How to request your claim file</a>.</p>
+""",
+"faq": [
+("Will a complaint to the insurance department get my claim paid?",
+ "Not necessarily. Regulators look at whether the insurer followed the law. The Texas Department of Insurance, for example, says it can't decide whether treatment is medically necessary or force a company to pay a claim if the company didn't violate the law. An appeal and external review are the main routes for overturning a denial."),
+("Does a complaint replace my appeal?",
+ "No. They're separate. Keep your appeal moving and watch your deadline while a complaint is open."),
+("My plan is through my employer. Can the state help?",
+ "If the plan is fully insured, usually yes. If it's self-funded, most state insurance laws don't apply. Contact the U.S. Department of Labor's Employee Benefits Security Administration at askebsa.dol.gov or 1-866-444-3272."),
+("How do I complain about a Medicare Advantage plan?",
+ "File a grievance with the plan, use the Medicare Complaint Form, or call 1-800-MEDICARE. If a plan refused to cover something, file an appeal."),
+],
+"related": ['external-review', 'employer-plan-appeal', 'request-claim-file-and-criteria'],
+"sources": ['hcgov_help', 'kff_regulation', 'tdi_complaint', 'tdi_process', 'tdi_notreg', 'dmhc_plan_first', 'wa_oic_complaints', 'medicare_plan_complaints', 'cms_ma_grievances', 'cms_mbo', 'ship', 'cfr_438402_lii', 'hcgov_external'],
 },
 ]
