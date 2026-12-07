@@ -37,6 +37,9 @@ Do not write a topic that overlaps an existing guide; extend that guide instead.
 - [x] bariatric-surgery-denied (2026-11-30)
 - [x] autism-aba-therapy-denied (2026-11-30)
 - [x] dental-vision-denied-medical-plan (2026-11-30)
+- [x] appeal-for-a-family-member (2026-12-07)
+- [x] request-claim-file-and-criteria (2026-12-07)
+- [x] state-insurance-department-complaint (2026-12-07)
 
 ## Priority 1 — high search intent, clear pain point
 - [ ] Emergency room visit denied: your rights under the ACA and the No Surprises Act — SKIPPED 2026-10-26: overlaps prior-authorization-denial (no PA for emergencies, prudent layperson) and out-of-network-denial (No Surprises Act); extend those instead (changes to existing guides need Joe's review)
@@ -59,16 +62,16 @@ Do not write a topic that overlaps an existing guide; extend that guide instead.
 - [x] Fertility treatment denied — fertility-treatment-denied (2026-11-23)
 - [x] Bariatric surgery denied — bariatric-surgery-denied (2026-11-30)
 - [x] Autism / ABA therapy denied — autism-aba-therapy-denied (2026-11-30)
-- [ ] Gender-affirming care denied (facts and process only; check state law)
+- [ ] Gender-affirming care denied (facts and process only; check state law) — SKIPPED 2026-12-07: federal and state rules changed repeatedly in 2025–2026 and are still moving; too risky to auto-publish. Joe to decide whether to commission it with a manual review
 - [ ] Cancer treatment or clinical trial costs denied — SKIPPED 2026-11-30: clinical trial routine-cost rules already covered in experimental-investigational-denial; extend that guide instead (needs Joe's review)
 - [x] Dental or vision claim denied under a medical plan — dental-vision-denied-medical-plan (2026-11-30)
 
 ## Priority 3 — process and next steps
-- [ ] How long does an insurance appeal take? (decision timelines by plan type)
-- [ ] What to do if your appeal is denied again
-- [ ] How to file a complaint with your state insurance department
-- [ ] Appealing for a family member: authorized representative forms
-- [ ] How to request your claim file and the criteria the plan used
+- [ ] How long does an insurance appeal take? (decision timelines by plan type) — SKIPPED 2026-12-07: decision times are already stated in each plan-type guide; better as a table added to /deadline/ (design change, needs Joe)
+- [ ] What to do if your appeal is denied again — SKIPPED 2026-12-07: mostly overlaps external-review and the Medicare/Medicaid guides' next-level sections
+- [x] How to file a complaint with your state insurance department — state-insurance-department-complaint (2026-12-07)
+- [x] Appealing for a family member: authorized representative forms — appeal-for-a-family-member (2026-12-07)
+- [x] How to request your claim file and the criteria the plan used — request-claim-file-and-criteria (2026-12-07)
 - [ ] Medicaid fair hearing: what happens at the hearing
 - [ ] Keeping Medicaid benefits during an appeal (continuation of benefits)
 - [ ] Short-term health plans and denials: what protections do and don't apply
