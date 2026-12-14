@@ -40,6 +40,9 @@ Do not write a topic that overlaps an existing guide; extend that guide instead.
 - [x] appeal-for-a-family-member (2026-12-07)
 - [x] request-claim-file-and-criteria (2026-12-07)
 - [x] state-insurance-department-complaint (2026-12-07)
+- [x] medicaid-fair-hearing (2026-12-14)
+- [x] self-funded-employer-plans (2026-12-14)
+- [x] eob-vs-denial-letter (2026-12-14)
 
 ## Priority 1 — high search intent, clear pain point
 - [ ] Emergency room visit denied: your rights under the ACA and the No Surprises Act — SKIPPED 2026-10-26: overlaps prior-authorization-denial (no PA for emergencies, prudent layperson) and out-of-network-denial (No Surprises Act); extend those instead (changes to existing guides need Joe's review)
@@ -72,10 +75,10 @@ Do not write a topic that overlaps an existing guide; extend that guide instead.
 - [x] How to file a complaint with your state insurance department — state-insurance-department-complaint (2026-12-07)
 - [x] Appealing for a family member: authorized representative forms — appeal-for-a-family-member (2026-12-07)
 - [x] How to request your claim file and the criteria the plan used — request-claim-file-and-criteria (2026-12-07)
-- [ ] Medicaid fair hearing: what happens at the hearing
-- [ ] Keeping Medicaid benefits during an appeal (continuation of benefits)
-- [ ] Short-term health plans and denials: what protections do and don't apply
-- [ ] Self-funded employer plans: why state rules may not apply
+- [x] Medicaid fair hearing: what happens at the hearing — medicaid-fair-hearing (2026-12-14)
+- [ ] Keeping Medicaid benefits during an appeal (continuation of benefits) — SKIPPED 2026-12-14: covered in medicaid-appeal (plan level) and medicaid-fair-hearing (hearing level)
+- [ ] Short-term health plans and denials: what protections do and don't apply — SKIPPED 2026-12-14: federal duration rules in flux (2024 rule not being enforced per Aug 2025 statement; promised rulemaking not yet published as of Nov 2026; litigation ongoing). Revisit when the new rule is out, or Joe can commission it with manual review
+- [x] Self-funded employer plans: why state rules may not apply — self-funded-employer-plans (2026-12-14)
 - [ ] Out-of-network bills after an in-network surgery (No Surprises Act)
-- [ ] Explanation of Benefits (EOB) vs. denial letter: how to tell the difference
+- [x] Explanation of Benefits (EOB) vs. denial letter: how to tell the difference — eob-vs-denial-letter (2026-12-14)
 - [ ] Claim adjustment reason codes (CARC) cheat sheet for patients

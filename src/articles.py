@@ -433,6 +433,59 @@ SRC = {
                           'https://insurance.wa.gov/consumer-complaint-center-faq'),
     "hcgov_help": ('HealthCare.gov: How can I get consumer help if I have insurance?',
                    'https://healthcare.gov/how-can-i-get-consumer-help-if-i-have-insurance'),
+    # --- 2026-12-14: Medicaid fair hearings, self-funded plans, EOB vs denial letter ---
+    "cfr_431e": ('42 CFR Part 431, Subpart E (Medicaid fair hearings for applicants and beneficiaries)',
+                 'https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-431/subpart-E'),
+    "cfr_431240": ('42 CFR 431.240 (conducting the hearing)',
+                   'https://www.law.cornell.edu/cfr/text/42/431.240'),
+    "cfr_431242": ('42 CFR 431.242 (procedural rights of the applicant or beneficiary)',
+                   'https://www.law.cornell.edu/cfr/text/42/431.242'),
+    "cms_fairhearings": ('CMS: Understanding Medicaid Fair Hearings (Mar. 2024)',
+                         'https://www.medicaid.gov/resources-for-states/downloads/mdcid-fair-hrings-prtnr-rsurce.pdf'),
+    "tx_hhsc_fh": ('Texas Health and Human Services: Fair and fraud hearings — frequently asked questions',
+                   'https://hhs.texas.gov/services/your-rights/fair-fraud-hearings/fair-fraud-hearings-frequently-asked-questions'),
+    "ny_otda_fh": ('New York OTDA: Fair hearings — frequently asked questions',
+                   'https://otda.ny.gov/hearings/faq.asp'),
+    "ny_otda_phone": ('New York OTDA: Telephone hearings',
+                      'https://otda.ny.gov/hearings/telephonic-hearings.asp'),
+    "cdss_hearings": ('California Department of Social Services: State Hearings — general information',
+                      'https://www.cdss.ca.gov/inforesources/state-hearings/general-information'),
+    "cms_cib_20251118": ('CMS: CMCS Informational Bulletin on P.L. 119-21 Medicaid eligibility provisions (Nov. 18, 2025)',
+                         'https://www.medicaid.gov/federal-policy-guidance/downloads/cib11182025.pdf'),
+    "cms_2454_fs": ('CMS fact sheet: Medicaid Community Engagement Requirement interim final rule (CMS-2454-IFC, June 2026)',
+                    'https://cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms'),
+    "tdi_fi_si": ('Texas Department of Insurance: Fully insured vs. self-insured health plans',
+                  'https://tdi.texas.gov/tips/fully-insured-vs-self-insured.html'),
+    "tdi_selffunded": ('Texas Department of Insurance: Self-funded health plans',
+                       'https://tdi.texas.gov/CONSUMER/selffundedplans.html'),
+    "nh_selffunded": ('New Hampshire Insurance Department: Understand self-funded or self-insured health plans',
+                      'https://insurance.nh.gov/consumers/health-insurance/healthcare-and-long-term-care-appeals/understand-self-funded-or-self'),
+    "cms_nsa_protections": ('CMS: No Surprises Act — Overview of Key Consumer Protections',
+                            'https://www.cms.gov/files/document/nsa-keyprotections.pdf'),
+    "dol_mhpaea_fs": ('DOL fact sheet: The Mental Health Parity and Addiction Equity Act (MHPAEA)',
+                      'https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/fact-sheets/mental-health-parity-equity-act.pdf'),
+    "dol_compliance_guide": ('DOL/EBSA: Health Benefits Coverage Under Federal Law (compliance assistance guide)',
+                             'https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/publications/compliance-assistance-guide.pdf'),
+    "cfr_2590_2719": ('29 CFR 2590.715-2719 (internal claims and appeals and external review for group health plans)',
+                      'https://www.law.cornell.edu/cfr/text/29/2590.715-2719'),
+    "dol_tr2011_02": ('DOL Technical Release 2011-02 (external review for self-insured plans, June 2011)',
+                      'https://www.dol.gov/sites/default/files/ebsa/employers-and-advisers/guidance/technical-releases/11-02.pdf'),
+    "va_scc_ext": ('Virginia State Corporation Commission, Bureau of Insurance: External Review',
+                   'https://scc.virginia.gov/pages/External-Review-(1)'),
+    "dol_erisa": ('DOL: Employee Retirement Income Security Act (ERISA)',
+                  'https://www.dol.gov/general/topic/health-plans/erisa'),
+    "dol_planinfo": ('DOL: Plan Information (your right to plan documents)',
+                     'https://www.dol.gov/general/topic/health-plans/planinformation'),
+    "cms_nonfed_checklist": ('CMS: Market reform provisions for self-funded, non-federal governmental plans (checklist)',
+                             'https://www.cms.gov/CCIIO/Resources/Forms-Reports-and-Other-Resources/Downloads/Market-Reforms-ACA-and-HIPAA-non-grandfathered-plan-provisions.pdf'),
+    "cms_eob": ('CMS: Medical bill rights — How to read an explanation of benefits (EOB)',
+                'https://cms.gov/medical-bill-rights/help/guides/explanation-of-benefits'),
+    "mia_eob": ('Maryland Insurance Administration: Explanation of Benefits',
+                'https://insurance.maryland.gov/Consumer/Pages/EOB.aspx'),
+    "medicare_msn_page": ('Medicare.gov: Medicare Summary Notice (MSN)',
+                          'https://medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice'),
+    "medicare_partd_eob": ('Medicare.gov: Explanation of Benefits (Medicare drug plans)',
+                           'https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/explanation-of-benefits'),
 }
 
 # hub tags: plan:<id> or reason:<id> or start
@@ -543,6 +596,7 @@ ARTICLES = [
 <li><strong>Urgent language.</strong> If you're in ongoing treatment, ask for an expedited (72-hour) appeal.</li>
 </ul>
 <p>Want to see exactly what the plan relied on? See <a href="/guides/request-claim-file-and-criteria/">how to request your claim file and the criteria</a>.</p>
+<p>Only have an Explanation of Benefits? See <a href="/guides/eob-vs-denial-letter/">EOB vs. denial letter: how to tell the difference</a>.</p>
 """,
 "faq": [
 ("What does CO mean on a denial?",
@@ -718,6 +772,7 @@ ARTICLES = [
 <li><strong>Self-funded plans</strong> (common at large employers) usually use an accredited independent reviewer that the plan hires under federal rules. Plans run by government employers may use the federal HHS process instead.</li>
 </ul>
 <p>Your final denial letter must explain the external review option and deadline. If you aren't sure, ask your HR or benefits office whether the plan is "fully insured" or "self-funded."</p>
+<p>Why the difference matters, and how to tell which you have: <a href="/guides/self-funded-employer-plans/">self-funded employer plans</a>.</p>
 <p>Plans that were in place before March 23, 2010 and haven't changed much ("grandfathered" plans) may not have to offer external review.</p>
 
 <h2>What to send</h2>
@@ -763,6 +818,7 @@ ARTICLES = [
 <h2>Next: the state fair hearing</h2>
 <p>If the plan upholds its decision, you can ask your state Medicaid agency for a <strong>state fair hearing</strong>. States set the deadline, between 90 and 120 days from the plan's decision, and your notice will say which. Some states also offer an external medical review.</p>
 <p>To keep receiving a service through the fair hearing, you must request the hearing and ask to continue benefits within 10 days of the plan's appeal decision.</p>
+<p>What happens at the hearing itself? See <a href="/guides/medicaid-fair-hearing/">Medicaid fair hearings: what to expect and how to prepare</a>.</p>
 
 <h2>Free help</h2>
 <p>Your state's Medicaid ombudsman or legal aid office can often help for free. The number is usually on your plan's notice.</p>
@@ -976,6 +1032,7 @@ ARTICLES = [
 
 <h2>State program or federal process</h2>
 <p>Most states run their own external review program for plans they regulate. Five states, Alabama, Florida, Georgia, Texas and Wisconsin, use the federal process for many plans, and self-funded employer plans in every state generally use an accredited independent reviewer the plan hires under federal rules. Your final denial letter should tell you which applies. <a href="/states/">Find your state's program</a>.</p>
+<p>Not sure how your job-based plan is funded? See <a href="/guides/self-funded-employer-plans/">self-funded employer plans</a>.</p>
 
 <h2>Deadlines and timing</h2>
 <ul>
@@ -2750,6 +2807,7 @@ ARTICLES = [
 <li><strong>Medicaid:</strong> your Medicaid plan and your state Medicaid agency. See below.</li>
 <li><strong>Federal employees and military service members:</strong> Texas, for example, points federal employees to the U.S. Office of Personnel Management and military service members to TRICARE.</li>
 </ul>
+<p>Not sure whether your job-based plan is self-funded? See <a href="/guides/self-funded-employer-plans/">self-funded employer plans</a>.</p>
 <p>Many states also run Consumer Assistance Programs that help with problems or questions about health insurance. HealthCare.gov links to them; if your state has none, it lists your state's Department of Insurance.</p>
 
 <h2>What a state insurance department can and can't do</h2>
@@ -2809,5 +2867,279 @@ ARTICLES = [
 ],
 "related": ['external-review', 'employer-plan-appeal', 'request-claim-file-and-criteria'],
 "sources": ['hcgov_help', 'kff_regulation', 'tdi_complaint', 'tdi_process', 'tdi_notreg', 'dmhc_plan_first', 'wa_oic_complaints', 'medicare_plan_complaints', 'cms_ma_grievances', 'cms_mbo', 'ship', 'cfr_438402_lii', 'hcgov_external'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'medicaid-fair-hearing',
+"tags": ['plan:medicaid'],
+"reviewed": ('2026-12-14', 'December 14, 2026'),
+"title": 'Medicaid Fair Hearing: What Happens at the Hearing and How to Prepare',
+"h1": 'Medicaid fair hearing: what happens at the hearing',
+"desc": "What to expect at a Medicaid fair hearing: who runs it, phone or in-person, your rights to see the file and bring witnesses, how the decision is made, and how to prepare.",
+"minutes": 8,
+"short": "<p><strong>Short answer:</strong> A fair hearing is your chance to tell an <strong>impartial hearing officer</strong>, not the person who denied you, why a Medicaid decision is wrong. You can see the case file before and during the hearing, bring witnesses and documents, question the other side's evidence, and bring someone to speak for you. The decision must be based <strong>only on the evidence presented at the hearing</strong>, so bring everything. States must ordinarily decide within <strong>90 days</strong>. Many hearings are held by phone.</p>",
+"body": """
+<h2>When you get a fair hearing</h2>
+<p>Federal rules require every state Medicaid program to offer a fair hearing to anyone who believes the agency acted wrongly, or whose claim was denied or not acted on promptly. That covers decisions about eligibility and about services.</p>
+<ul>
+<li><strong>Decisions by the state or county Medicaid office:</strong> you can ask for a hearing directly. Your state sets the deadline, but it can't be more than <strong>90 days</strong> from the date the notice was mailed. Your notice states your exact deadline.</li>
+<li><strong>Decisions by a Medicaid managed care plan:</strong> first appeal to the plan. If the plan upholds its decision, your state gives you between <strong>90 and 120 calendar days</strong> from the plan's decision notice to ask for a hearing. Your notice gives the exact deadline. If the plan doesn't follow the notice and timing rules for your appeal, you're treated as having finished the plan's appeal and can go straight to a hearing. <a href="/guides/medicaid-appeal/">How the plan appeal works</a>.</li>
+</ul>
+<p>Every state must accept hearing requests by mail or in person, and many also take them by phone or online. Your notice says how to ask. <a href="/deadline/">Work out your plan appeal deadline</a>.</p>
+
+<h2>If your health can't wait</h2>
+<p>You can ask for an <strong>expedited (fast) hearing</strong> when the usual timeline could jeopardize your life, your health, or your ability to attain, maintain or regain maximum function. After a managed care plan appeal, an expedited decision is due no later than <strong>3 working days</strong> after the state receives the case file from the plan. Ask your doctor for a short letter explaining why waiting is risky. <a href="/guides/urgent-expedited-appeal/">More on urgent appeals</a>.</p>
+
+<h2>Before the hearing</h2>
+<ul>
+<li><strong>You'll get written notice.</strong> The hearing can be held only after adequate written notice, at a reasonable time, date and place. California, for example, says it mails the hearing notice at least 10 days before the hearing.</li>
+<li><strong>You can see the file.</strong> You or your representative have the right to look at the contents of your case file and every document the agency plans to use at the hearing, both before and during it. Texas says the agency must send you a copy of the documents it will use at the hearing, before the hearing. New York says you have the right to look at your case record and get free copies.</li>
+<li><strong>Check when evidence is due.</strong> Some states want your papers in advance. For phone hearings, New York says your evidence should reach its hearing office at least two business days before the hearing, by upload, email, fax or mail.</li>
+<li><strong>If you can't make the date,</strong> contact the hearing office before the hearing. Texas says to call the number on your Notice of Hearing or write to the office. New York calls this asking for an adjournment.</li>
+</ul>
+
+<h2>Who runs the hearing</h2>
+<p>Federal rules say the hearing must be conducted by one or more <strong>impartial officials</strong> who weren't directly involved in the original decision. Texas says its hearing officers are required by state and federal law to be impartial and have no previous knowledge of the case. In New York, an Administrative Law Judge conducts the hearing, listens to testimony and collects evidence.</p>
+<p>Someone from the other side is usually there too. New York says a person from your local social services agency will attend to explain the decision. If the decision came from a managed care plan, the plan is a party to the hearing along with you.</p>
+
+<h2>Phone, video or in person</h2>
+<p>CMS says hearings may be held in person, by phone or by videoconference, depending on the state and the person's needs. Practice varies:</p>
+<ul>
+<li><strong>Texas:</strong> most hearings are held by phone, and in most cases you call into a conference line.</li>
+<li><strong>New York:</strong> if you're disabled and can't travel, a telephone hearing may be scheduled for you. You'll need medical documentation that you can't travel to the hearing location.</li>
+<li><strong>California:</strong> if your hearing is set by phone, you can ask for an in-person hearing.</li>
+</ul>
+<p>Your hearing notice tells you which format you have and how to change it.</p>
+
+<h2>What happens during the hearing</h2>
+<p>Hearings are less formal than court, but they are on the record. Texas says the hearing officer opens the hearing record and puts everyone under oath once everyone is present. New York says hearings are recorded. A typical hearing runs like this:</p>
+<ol>
+<li>The hearing officer explains the issue and how the hearing will go.</li>
+<li>The agency or plan explains why it made its decision.</li>
+<li>You explain why you think the decision is wrong, and present your documents and witnesses.</li>
+<li>Each side can ask the other questions.</li>
+<li>The hearing officer closes the record and decides later, in writing.</li>
+</ol>
+<p>The exact order depends on your state. Federal rules guarantee you or your representative the chance to:</p>
+<ul>
+<li>Examine the case file and the documents the agency will use, before and during the hearing.</li>
+<li>Bring witnesses.</li>
+<li>Establish all the facts that matter to your case.</li>
+<li>Present your argument without undue interference.</li>
+<li>Question or refute any testimony or evidence, including confronting and cross-examining adverse witnesses.</li>
+</ul>
+<p><strong>Medical questions:</strong> if the hearing involves medical issues, the hearing officer can order a medical assessment from someone other than the person who made the original decision, if the officer considers it necessary. It's obtained at the agency's expense and becomes part of the record.</p>
+
+<h2>Who can speak for you</h2>
+<p>Your notice must tell you that you can represent yourself or use a lawyer, a relative, a friend or another spokesperson. CMS lists the same choices. Texas says you have the right to ask someone to represent you and help you state your case. Your state's legal aid office may help for free. If someone else is handling the case for you, get the authorization paperwork in early. <a href="/guides/appeal-for-a-family-member/">Appealing for a family member</a>.</p>
+
+<h2>How to prepare</h2>
+<p>The decision must be based <strong>only on evidence introduced at the hearing</strong>. If a document or a point isn't put in at the hearing, the hearing officer can't rely on it. So:</p>
+<ol>
+<li><strong>Read the notice closely.</strong> Write down the exact reason given and the rule it cites. Your job is to show why that reason is wrong for you.</li>
+<li><strong>Get the file early.</strong> Ask for your case file and the documents the agency or plan will use. For a plan decision, ask for the criteria it applied. <a href="/guides/request-claim-file-and-criteria/">How to request your file and the criteria</a>.</li>
+<li><strong>Get a letter from your doctor</strong> that answers the stated reason directly: your diagnosis, what's been tried, and why the service is needed. <a href="/guides/letter-of-medical-necessity/">What the letter should include</a>.</li>
+<li><strong>Line up witnesses.</strong> A doctor, therapist, caregiver or family member who can describe your needs. Ask the hearing office how witnesses join a phone hearing.</li>
+<li><strong>Make a one-page summary:</strong> what was decided, why it's wrong, and what you're asking for. Number your documents so you can refer to them.</li>
+<li><strong>Send copies on time,</strong> following your notice's instructions, and keep your originals.</li>
+<li><strong>Test your phone and find a quiet place</strong> if it's a phone or video hearing.</li>
+</ol>
+
+<h2>Keeping your services during the hearing</h2>
+<p>If the state or county is ending or reducing a service and you ask for a hearing before the date the change takes effect, federal rules generally bar the agency from stopping or reducing it until the hearing decision. If the agency acted without the required advance notice, it generally must reinstate the service if you ask for a hearing within 10 days of receiving the notice (the notice is treated as received 5 days after its date). If you lose, the agency may try to recover the cost of services you received only because they continued. Managed care plans have their own timing rules for continuing services; see <a href="/guides/medicaid-appeal/">the plan appeal guide</a> and your notice.</p>
+
+<h2>The decision</h2>
+<ul>
+<li><strong>Timing:</strong> ordinarily within 90 days. For a hearing after a managed care appeal, the 90 days count from when you filed the plan appeal, not including the days you took to ask for the hearing. Texas says its hearing officers must not take longer than 90 days.</li>
+<li><strong>In writing:</strong> you'll get a written decision, which must tell you about any right to further review by the state agency or a court.</li>
+<li><strong>If you win:</strong> the agency must promptly make corrective payments, going back to the date the incorrect action was taken.</li>
+<li><strong>If you lose:</strong> read the decision for next steps and deadlines. New York, for example, says a lawsuit must be started within four months after the decision. Legal aid can tell you whether a further appeal makes sense.</li>
+</ul>
+
+<h2>Coming January 2027: work requirement decisions</h2>
+<p>A 2025 federal law, P.L. 119-21, added a community engagement (work) requirement for certain adults on Medicaid. CMS says states must generally implement it no later than January 1, 2027. CMS guidance says states must give written notice and fair hearing rights under the same federal fair hearing rules if they find someone hasn't met the requirement. Before that, the state must send a notice of noncompliance and give you 30 calendar days to show you meet the requirement.</p>
+""",
+"faq": [
+("How long do I have to ask for a Medicaid fair hearing?",
+ "For decisions by the state or county, your state sets the deadline, up to 90 days from the date the notice was mailed. After a managed care plan upholds its decision, your state gives you between 90 and 120 calendar days from the plan's decision notice. Your notice gives your exact deadline."),
+("Can my Medicaid fair hearing be by phone?",
+ "Often, yes. CMS says hearings may be held in person, by phone or by videoconference, depending on the state and your needs. Texas holds most hearings by phone. Your hearing notice explains the format and how to ask for a change."),
+("Do I need a lawyer for a Medicaid fair hearing?",
+ "No. You can represent yourself or bring a lawyer, a relative, a friend or another spokesperson. Legal aid offices often help for free."),
+("How long does a fair hearing decision take?",
+ "Ordinarily up to 90 days. After a managed care plan appeal, an expedited hearing decision is due within 3 working days after the state receives the plan's case file."),
+("What happens if I win my fair hearing?",
+ "The agency must promptly make corrective payments, going back to the date the incorrect action was taken."),
+],
+"related": ['medicaid-appeal', 'request-claim-file-and-criteria', 'appeal-for-a-family-member'],
+"sources": ['cfr_431e', 'cfr_431240', 'cfr_431242', 'cfr_438408', 'cms_fairhearings', 'tx_hhsc_fh', 'ny_otda_fh', 'ny_otda_phone', 'cdss_hearings', 'cms_cib_20251118', 'cms_2454_fs'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'self-funded-employer-plans',
+"tags": ['plan:employer'],
+"reviewed": ('2026-12-14', 'December 14, 2026'),
+"title": 'Self-Funded Employer Health Plans: Why State Insurance Rules May Not Apply',
+"h1": 'Self-funded employer plans: why state rules may not apply',
+"desc": "Most people with job-based coverage are in self-funded plans, which state insurance laws mostly don't reach. How to tell if yours is one, which federal protections still apply, and where to get help.",
+"minutes": 7,
+"short": "<p><strong>Short answer:</strong> In a <strong>self-funded</strong> plan, your employer pays claims from its own funds and usually hires an insurance company only to run the paperwork. Federal law (ERISA) generally keeps <strong>state insurance laws</strong>, including state coverage mandates, from applying to these plans. Federal protections still apply: at least <strong>180 days to appeal</strong>, free copies of documents, <strong>independent external review</strong> for most plans, the No Surprises Act, and mental health parity. Questions and complaints go to the <strong>U.S. Department of Labor</strong> (1-866-444-3272), not your state.</p>",
+"body": """
+<h2>Fully insured vs. self-funded</h2>
+<p>Job-based plans are paid for in one of two ways:</p>
+<ul>
+<li><strong>Fully insured:</strong> the employer pays a premium to an insurance company or HMO, which takes on the risk of paying claims. The Texas Department of Insurance says that's why they're called fully insured.</li>
+<li><strong>Self-funded (self-insured):</strong> the employer pays claims itself. Texas notes these employers usually hire insurance companies to handle claims and paperwork, so a well-known insurer's name on your card doesn't tell you which kind of plan you have.</li>
+</ul>
+<p>Self-funding is the norm. In KFF's 2026 Employer Health Benefits Survey, <strong>71% of covered workers</strong> were in self-funded plans: 25% at smaller firms and 85% at larger firms. KFF also found that 38% of covered workers at smaller firms were in <strong>level-funded</strong> plans, which combine a relatively small self-funded part with stop-loss insurance that limits the employer's costs.</p>
+
+<h2>Why state rules may not apply</h2>
+<p>KFF explains that ERISA, the federal law that governs most private employer benefit plans, "preempts" or prevents state law from applying to most self-insured group health plans. As a result, most state insurance laws, including state benefit mandates, don't apply to them.</p>
+<p>State insurance departments say the same. New Hampshire's says the state does not regulate self-funded ERISA health plans and that their regulation rests with the U.S. Department of Labor. Texas says self-funded plans are regulated by federal law and are under the Labor Department's jurisdiction.</p>
+<p>In practice, that can mean:</p>
+<ul>
+<li><strong>State coverage requirements</strong> (such as state laws on fertility care or autism therapy) may not apply. <a href="/guides/fertility-treatment-denied/">Example: fertility treatment</a>.</li>
+<li><strong>Your state's external review program</strong> usually isn't the one you'll use. See below.</li>
+<li><strong>A complaint to your state insurance department</strong> usually isn't the right route. <a href="/guides/state-insurance-department-complaint/">Who handles which complaints</a>.</li>
+</ul>
+<p>State law still generally applies to fully insured plans, which is why the difference matters.</p>
+
+<h2>What still protects you</h2>
+<p>Self-funded plans follow federal rules, and many of the most useful ones for a denial apply to them.</p>
+<h3>Claims and appeals</h3>
+<ul>
+<li><strong>At least 180 days</strong> to file an appeal after a denial. Your plan documents may allow longer. <a href="/deadline/">Check your deadline</a>.</li>
+<li><strong>Decision deadlines</strong> on appeal: 72 hours for urgent care, 30 days for care you haven't had yet, 60 days for care you've already received.</li>
+<li><strong>Free copies</strong> of documents, records and other information relevant to your claim, if you request them. <a href="/guides/request-claim-file-and-criteria/">How to ask</a>.</li>
+<li><strong>If the plan doesn't follow the rules</strong> strictly, you can be treated as having finished the internal appeal, which lets you move to the next step.</li>
+</ul>
+<p><a href="/guides/employer-plan-appeal/">How to appeal a job-based plan</a>.</p>
+
+<h3>External review</h3>
+<p>For most plans that aren't "grandfathered," you can ask for an independent external review after a final denial based on medical judgment. For self-funded private employer plans, the reviewer is usually an <strong>independent review organization (IRO)</strong> the plan has contracted with under federal rules. The plan must contract with <strong>at least three IROs</strong> and rotate cases among them, or assign them in another unbiased way. Some states let self-funded plans choose their state's program instead. Virginia, for example, lets some self-insured plans opt in to its external review. Your final denial letter must explain which process applies. <a href="/guides/external-review/">How external review works</a>.</p>
+
+<h3>Other federal protections</h3>
+<ul>
+<li><strong>No Surprises Act:</strong> CMS lists employment-based group health plans, both self-funded and fully insured, among the coverage it protects. <a href="/guides/out-of-network-denial/">Surprise bills and out-of-network denials</a>.</li>
+<li><strong>Mental health parity:</strong> the federal parity law applies to plans of employers with more than 50 employees, self-insured as well as fully insured. Plans of employers with 50 or fewer employees are exempt from this federal law. <a href="/guides/mental-health-parity-denial/">How to use parity rules</a>.</li>
+<li><strong>ACA rules for group plans:</strong> no pre-existing condition exclusions, and, if the plan covers children, coverage for adult children up to age 26. KFF notes that self-insured plans must follow federal benefit design standards such as the limits on lifetime and annual dollar caps, and that non-grandfathered private plans must cover recommended preventive services with no cost sharing.</li>
+</ul>
+
+<h2>How to tell which kind you have</h2>
+<ol>
+<li><strong>Check your insurance card.</strong> Texas says a self-funded plan's card will say the plan is <em>administered by</em> the insurance company or HMO, and might say "ASO," meaning the company provides administrative services only.</li>
+<li><strong>Read your plan documents,</strong> starting with the Summary Plan Description (SPD). The Department of Labor says the plan administrator must give you the SPD free of charge. Other plan documents are available on written request, free or for a copying fee.</li>
+<li><strong>Ask HR or your benefits administrator:</strong> "Is our health plan fully insured or self-funded?" Texas suggests talking to the benefits administrator where you work.</li>
+</ol>
+<p>Some states have their own markers. In Texas, a card without "TDI" or "DOI" on it means the plan is self-funded. That's a Texas rule, so don't rely on it in other states.</p>
+
+<h2>Government, church and level-funded plans</h2>
+<ul>
+<li><strong>Government employer plans</strong> (state, county, city, school district) generally aren't covered by ERISA, and neither are churches' plans for their own employees. CMS says self-funded, non-federal governmental plans must still provide internal claims appeals and external review, and some can use the federal HHS-run external review process. For these plans, Texas says to follow the complaint procedures in your plan's benefits booklet and other plan documents.</li>
+<li><strong>Level-funded plans</strong> are partly self-funded. If you're not sure how your state treats yours, ask your state insurance department and the Department of Labor.</li>
+</ul>
+
+<h2>Where to get help</h2>
+<ul>
+<li><strong>U.S. Department of Labor, Employee Benefits Security Administration (EBSA):</strong> benefits advisors at <strong>1-866-444-3272</strong> or askebsa.dol.gov, where you can request help from a benefits advisor.</li>
+<li><strong>Your state insurance department</strong> can tell you whether it regulates your plan, if you're not sure. <a href="/states/">Find your state's program</a>.</li>
+<li><strong>Going to court:</strong> ERISA gives participants the right to sue for benefits. The Department of Labor says you normally must complete your plan's claim process before filing an action in court. That's a reason to file every appeal on time. This site doesn't give legal advice; talk to a lawyer about whether a lawsuit makes sense.</li>
+</ul>
+""",
+"faq": [
+("Does my state's insurance law apply to my employer's health plan?",
+ "It depends on how the plan is funded. State insurance laws generally apply to fully insured plans. ERISA generally keeps state insurance laws, including benefit mandates, from applying to self-funded private employer plans."),
+("How do I know if my health plan is self-funded?",
+ "Check your card for 'administered by' or 'ASO,' read your Summary Plan Description, or ask HR whether the plan is fully insured or self-funded."),
+("Can I get an external review if my plan is self-funded?",
+ "Usually, yes, if the plan isn't grandfathered and the denial involves medical judgment. Self-funded private plans typically use an independent review organization the plan contracts with; the plan must use at least three and rotate cases among them. Your final denial letter explains the process."),
+("Who do I complain to about a self-funded plan?",
+ "The U.S. Department of Labor's Employee Benefits Security Administration: askebsa.dol.gov or 1-866-444-3272."),
+("How common are self-funded plans?",
+ "Very. KFF's 2026 Employer Health Benefits Survey found 71% of covered workers were in self-funded plans."),
+],
+"related": ['employer-plan-appeal', 'external-review', 'state-insurance-department-complaint'],
+"sources": ['kff_ehbs2026', 'kff_regulation', 'tdi_fi_si', 'tdi_selffunded', 'nh_selffunded', 'ebsa_filing', 'cfr_2590_2719', 'dol_tr2011_02', 'va_scc_ext', 'cms_nsa_protections', 'dol_mhpaea_fs', 'dol_compliance_guide', 'dol_erisa', 'dol_planinfo', 'cms_nonfed_checklist', 'cms_ext'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'eob-vs-denial-letter',
+"tags": ['start'],
+"reviewed": ('2026-12-14', 'December 14, 2026'),
+"title": 'EOB vs. Denial Letter: How to Tell the Difference (and What to Do)',
+"h1": 'EOB vs. denial letter: how to tell the difference',
+"desc": "An Explanation of Benefits isn't a bill, and it isn't always a denial letter either. How to read the EOB, spot a denial or partial payment, and know when your appeal clock may be running.",
+"minutes": 7,
+"short": "<p><strong>Short answer:</strong> An <strong>Explanation of Benefits (EOB)</strong> shows what your provider charged, what your plan paid, and what you may owe. It <strong>isn't a bill</strong>. A <strong>denial notice</strong> explains why the plan won't pay and how to appeal. Sometimes one document does both: if your EOB shows a claim was denied or only partly paid and includes appeal instructions, treat it as a denial and start counting your deadline. If you're not sure, call the plan and ask for the written denial notice.</p>",
+"body": """
+<h2>What an EOB is</h2>
+<p>CMS describes an Explanation of Benefits as a statement that shows the total charges for your visit and how much your health plan covers. It says plainly: an EOB <strong>isn't a bill</strong>. Maryland's insurance regulator puts it the same way: the EOB is the insurer's explanation of how the costs of your care are split between you and the insurer.</p>
+<p>A typical EOB shows:</p>
+<ul>
+<li><strong>Who and when:</strong> the patient, the plan, the provider, the date of care, and a <strong>claim number</strong>.</li>
+<li><strong>Provider charges:</strong> what the provider billed.</li>
+<li><strong>Allowed charges:</strong> what the provider will be paid under your plan.</li>
+<li><strong>Paid by insurer:</strong> what the plan paid.</li>
+<li><strong>What you owe</strong> (sometimes called the patient balance).</li>
+<li><strong>Remark codes:</strong> short codes, usually two or three letters and numbers, explained at the bottom of the EOB.</li>
+</ul>
+<p>CMS says your bill from the provider shouldn't be higher than the patient balance on the EOB. If it is, talk to the provider. <a href="/guides/billing-coding-error-denial/">Billing errors and how to fix them</a>.</p>
+
+<h2>What a denial notice is</h2>
+<p>A denial notice (the formal name is "notice of adverse benefit determination") tells you the plan won't pay for, or cover, some or all of a service, and explains your rights. For job-based plans, federal rules say it must include:</p>
+<ul>
+<li>The specific reason or reasons for the denial.</li>
+<li>The specific plan provisions the decision is based on.</li>
+<li>Any additional information you'd need to send to fix the claim, and why.</li>
+<li>The plan's appeal procedures and time limits, and your right to bring a lawsuit after an appeal.</li>
+<li>For health plans, the internal rule, guideline or criterion relied on, or a statement that it's available free on request; and for medical necessity or "experimental" denials, an explanation of the clinical judgment, or a statement that it's available free on request.</li>
+</ul>
+<p>For job-based plans that aren't grandfathered and for Marketplace and other individual plans, the notice must also identify the claim (such as the date of service, the provider and the amount), give the <strong>denial code and its meaning</strong>, describe the standard the plan used, explain the internal appeal and external review processes, and tell you about any consumer assistance office that can help.</p>
+
+<h2>When an EOB is the denial</h2>
+<p>The two aren't always separate pieces of paper. Maryland's regulator says that if the insurer denies coverage or pays only part of a claim, the EOB includes instructions for filing a grievance or appeal. The Department of Labor notes that EOBs routinely show both the paid and unpaid parts of a claim, and it treats a <strong>partial payment</strong> as an adverse benefit determination that you can appeal.</p>
+<p>So read every EOB for these signs:</p>
+<ul>
+<li>"Paid by insurer" is <strong>$0</strong>, or less than you expected for a covered service.</li>
+<li>A line or code says "denied," "not covered," "not payable" or "not medically necessary."</li>
+<li>There's a section about <strong>appeal rights</strong> or how to file a grievance.</li>
+</ul>
+<p>If you see any of these, treat the EOB as a denial until you know otherwise.</p>
+
+<h2>Why it matters: your deadline</h2>
+<p>Appeal deadlines usually run from when you receive the denial: for example, at least 180 days for job-based and Marketplace plans. If your EOB is the plan's denial notice, that clock may already be running. Write down the date on the EOB and the day it arrived, and <a href="/deadline/">check your deadline</a>. Don't wait for a separate letter that may never come.</p>
+
+<h2>Medicare's versions</h2>
+<ul>
+<li><strong>Original Medicare: the Medicare Summary Notice (MSN).</strong> Medicare.gov says the MSN is a notice, not a bill. It lists the services billed to Medicare, what Medicare paid, and the most you may owe the provider. If a service was denied, Medicare suggests calling your provider's office first to make sure they sent the correct information, since they may be able to resubmit. To disagree with a decision, you can appeal: the last page of the MSN gives step-by-step directions. <a href="/guides/original-medicare-appeal/">How Original Medicare appeals work</a>.</li>
+<li><strong>Medicare drug plans (Part D):</strong> your plan sends an EOB each month you fill a prescription, summarizing your drug claims and costs. Medicare.gov says to review it and contact your plan if you find mistakes. A drug denial at the pharmacy works differently. <a href="/guides/prescription-drug-denial/">Prescription drug denials</a>.</li>
+<li><strong>Medicare Advantage:</strong> you can ask your plan for a reconsideration within 65 days of the date on its decision notice. Call the plan or check your Evidence of Coverage for how. <a href="/guides/medicare-advantage-appeal/">How Medicare Advantage appeals work</a>.</li>
+</ul>
+
+<h2>Medicaid</h2>
+<p>A Medicaid managed care plan must send a written notice when it denies or limits a service. The notice has to explain the reason, your right to appeal, how to do it, and when you can keep getting services during the appeal. <a href="/guides/medicaid-appeal/">How to appeal a Medicaid plan denial</a>.</p>
+
+<h2>What to do with an EOB that shows a denial</h2>
+<ol>
+<li><strong>Find the claim number, date of service and reason or code.</strong> <a href="/guides/how-to-read-a-denial-letter/">How to read the codes</a>.</li>
+<li><strong>Call the provider's billing office</strong> if the reason looks like missing information or a coding mistake. A corrected claim may fix it without an appeal.</li>
+<li><strong>Call the plan</strong> and ask: "Is this EOB your denial notice, or will you send a separate one? What's my appeal deadline?" Write down the date, the name of the person you spoke with, and the answer.</li>
+<li><strong>Ask for the full reason in writing</strong> if the EOB only shows a code, along with the criteria the plan used. For many plans, you can also ask for the diagnosis and treatment codes and their meanings. <a href="/guides/request-claim-file-and-criteria/">How to ask</a>.</li>
+<li><strong>Don't pay a disputed balance</strong> until you understand it, but don't ignore real bills either. Ask the provider to hold the account while you appeal.</li>
+<li><strong>File the appeal</strong> before the earliest possible deadline. <a href="/guides/how-to-appeal-a-health-insurance-denial/">The six steps to appeal</a>.</li>
+</ol>
+""",
+"faq": [
+("Is an Explanation of Benefits a bill?",
+ "No. CMS and state regulators say an EOB isn't a bill. It explains what the provider charged, what the plan paid, and what you may owe. Compare it with the provider's bill, which shouldn't be higher than the patient balance on the EOB."),
+("Can I appeal based on an EOB?",
+ "Yes, if it shows a claim was denied or only partly paid. The Department of Labor treats a partial payment by a job-based plan as a decision you can appeal. Call the plan to confirm the deadline and the appeals address."),
+("Does my appeal deadline start from the EOB?",
+ "It may. Deadlines usually run from when you receive the denial notice, and an EOB can be that notice if it includes the denial and appeal instructions. Count from the EOB to be safe."),
+("What is a Medicare Summary Notice?",
+ "It's Original Medicare's version of an EOB: a notice, not a bill, listing services billed to Medicare, what Medicare paid and the most you may owe. The last page explains how to appeal."),
+],
+"related": ['how-to-read-a-denial-letter', 'billing-coding-error-denial', 'how-to-appeal-a-health-insurance-denial'],
+"sources": ['cms_eob', 'mia_eob', 'erisa_ecfr', 'dol_claims_faq', 'cfr_147136_ecfr', 'medicare_msn_page', 'medicare_partd_eob', 'cms_partc', 'cfr_438404', 'hcgov_internal'],
 },
 ]
