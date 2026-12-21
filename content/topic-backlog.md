@@ -43,6 +43,9 @@ Do not write a topic that overlaps an existing guide; extend that guide instead.
 - [x] medicaid-fair-hearing (2026-12-14)
 - [x] self-funded-employer-plans (2026-12-14)
 - [x] eob-vs-denial-letter (2026-12-14)
+- [x] peer-to-peer-review (2026-12-21)
+- [x] out-of-network-bill-in-network-surgery (2026-12-21)
+- [x] denial-codes-explained (2026-12-21)
 
 ## Priority 1 — high search intent, clear pain point
 - [ ] Emergency room visit denied: your rights under the ACA and the No Surprises Act — SKIPPED 2026-10-26: overlaps prior-authorization-denial (no PA for emergencies, prudent layperson) and out-of-network-denial (No Surprises Act); extend those instead (changes to existing guides need Joe's review)
@@ -50,7 +53,7 @@ Do not write a topic that overlaps an existing guide; extend that guide instead.
 - [ ] Medicare Part D drug denial: coverage determination, redetermination and the IRE — SKIPPED 2026-10-26: overlaps prescription-drug-denial
 - [x] Denied because of a coding or billing error: how to get the provider to fix and resubmit — billing-coding-error-denial (2026-11-02)
 - [x] Timely filing denials: what you can and cannot do — timely-filing-denial (2026-11-02)
-- [ ] Peer-to-peer review: what it is and how to ask your doctor to request one — SKIPPED 2026-11-02 and 2026-11-09: thin official sourcing (no federal rule defines it); revisit if a CMS/state source turns up
+- [x] Peer-to-peer review: what it is and how to ask your doctor to request one — peer-to-peer-review (2026-12-21); earlier skipped for thin sourcing, now sourced from NAIC, CMS and state rules
 - [x] Letter of medical necessity: what your doctor should include (with a checklist) — letter-of-medical-necessity (2026-11-02)
 
 ## Priority 2 — specific services people search for
@@ -79,6 +82,6 @@ Do not write a topic that overlaps an existing guide; extend that guide instead.
 - [ ] Keeping Medicaid benefits during an appeal (continuation of benefits) — SKIPPED 2026-12-14: covered in medicaid-appeal (plan level) and medicaid-fair-hearing (hearing level)
 - [ ] Short-term health plans and denials: what protections do and don't apply — SKIPPED 2026-12-14: federal duration rules in flux (2024 rule not being enforced per Aug 2025 statement; promised rulemaking not yet published as of Nov 2026; litigation ongoing). Revisit when the new rule is out, or Joe can commission it with manual review
 - [x] Self-funded employer plans: why state rules may not apply — self-funded-employer-plans (2026-12-14)
-- [ ] Out-of-network bills after an in-network surgery (No Surprises Act)
+- [x] Out-of-network bills after an in-network surgery (No Surprises Act) — out-of-network-bill-in-network-surgery (2026-12-21)
 - [x] Explanation of Benefits (EOB) vs. denial letter: how to tell the difference — eob-vs-denial-letter (2026-12-14)
-- [ ] Claim adjustment reason codes (CARC) cheat sheet for patients
+- [x] Claim adjustment reason codes (CARC) cheat sheet for patients — denial-codes-explained (2026-12-21)
