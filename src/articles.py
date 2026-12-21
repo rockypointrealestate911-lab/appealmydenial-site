@@ -486,6 +486,54 @@ SRC = {
                           'https://medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice'),
     "medicare_partd_eob": ('Medicare.gov: Explanation of Benefits (Medicare drug plans)',
                            'https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/explanation-of-benefits'),
+    "naic_pa": ('NAIC: Prior Authorization White Paper (adopted by committee Dec. 10, 2025)',
+                'https://content.naic.org/sites/default/files/inline-files/pa-white-paper-adopted-12.10.2025-by-cmte.pdf'),
+    "md_p2p": ('Maryland Insurance Article § 15-10B-06 (determinations by private review agents)',
+               'https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=15-10B-06&enactments=false'),
+    "co_p2p": ('Colorado Division of Insurance: Amended Regulation 4-2-17 (effective Jan. 1, 2026)',
+               'https://doi.colorado.gov/sites/doi/files/documents/Amended%20Regulation%204-2-17.pdf'),
+    "nh_p2p": ('New Hampshire RSA 420-E:4-b (prior authorization, including peer-to-peer review)',
+               'https://gc.nh.gov/rsa/html/XXXVII/420-E/420-E-4-b.htm'),
+    "medicare_compare": ('Medicare.gov: Compare Original Medicare and Medicare Advantage',
+                         'https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage'),
+    "tx_p2p": ('28 Tex. Admin. Code § 19.1710 (requirements before issuing an adverse determination)',
+               'https://www.law.cornell.edu/regulations/texas/28-Tex-Admin-Code-SS-19-1710'),
+    "ny_4903": ('New York Insurance Law § 4903 (utilization review determinations)',
+                'https://www.nysenate.gov/legislation/laws/ISC/4903'),
+    "cms_cd_guidance": ('CMS: Parts C & D Enrollee Grievances, Organization/Coverage Determinations, and Appeals Guidance',
+                        'https://www.cms.gov/medicare/appeals-and-grievances/mmcag/downloads/parts-c-and-d-enrollee-grievances-organization-coverage-determinations-and-appeals-guidance.pdf'),
+    "cms_wiser_faq": ('CMS: WISeR Model Frequently Asked Questions',
+                      'https://www.cms.gov/priorities/innovation/files/document/wiser-model-frequently-asked-questions'),
+    "cfr_422578": ('42 CFR 422.578 (right to a Medicare Advantage reconsideration)',
+                   'https://www.law.cornell.edu/cfr/text/42/422.578'),
+    "cfr_149420": ('45 CFR 149.420 (balance billing by out-of-network providers at in-network facilities)',
+                   'https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-149/subpart-E/section-149.420'),
+    "cfr_14930": ('45 CFR 149.30 (surprise billing definitions)',
+                  'https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-149/subpart-A/section-149.30'),
+    "usc_300gg132": ('42 U.S.C. 300gg-132 (balance billing for non-emergency services at in-network facilities)',
+                     'https://www.law.cornell.edu/uscode/text/42/300gg-132'),
+    "cfr_2590716": ('29 CFR 2590.716-5 (preventing surprise bills for non-emergency services)',
+                    'https://www.law.cornell.edu/cfr/text/29/2590.716-5'),
+    "cms_nsa_toolkit": ('CMS: No Surprises Act Toolkit for Consumer Advocates',
+                        'https://www.cms.gov/files/document/nsa-toolkit-combined.pdf'),
+    "cms_nsa_helping": ('CMS: Helping Consumers Protect Their Rights Under the No Surprises Act',
+                        'https://www.cms.gov/files/document/nsa-helping-consumers.pdf'),
+    "cms_nsa_forms": ('CMS: Standard Notice and Consent Documents Under the No Surprises Act',
+                      'https://www.cms.gov/files/document/standard-notice-consent-forms-nonparticipating-providers-emergency-facilities-regarding-consumer.pdf'),
+    "dol_nsa": ('DOL/EBSA: Avoid Surprise Healthcare Expenses — How the No Surprises Act Can Protect You',
+                'https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/avoid-surprise-healthcare-expenses'),
+    "x12_group": ('X12: Claim Adjustment Group Codes',
+                  'https://x12.org/codes/claim-adjustment-group-codes'),
+    "cms_ch22": ('CMS: Medicare Claims Processing Manual, Chapter 22 (remittance advice)',
+                 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c22.pdf'),
+    "cms_remit": ('CMS: Health Care Payment and Remittance Advice',
+                  'https://www.cms.gov/medicare/coding-billing/electronic-billing/health-care-payment-remittance-advice'),
+    "medicare_cob": ('Medicare.gov: How Medicare Works with Other Insurance (publication 02179)',
+                     'https://www.medicare.gov/publications/02179-how-medicare-works-with-other-insurance.pdf'),
+    "naic_using": ('NAIC: Consumer Guide to Using Your Health Plan',
+                   'https://content.naic.org/sites/default/files/publication-consumer-using-your-health-plan.pdf'),
+    "x12_faq": ('X12: External code list FAQs (how code lists are maintained)',
+                'https://x12.org/codes/faq'),
 }
 
 # hub tags: plan:<id> or reason:<id> or start
@@ -597,6 +645,7 @@ ARTICLES = [
 </ul>
 <p>Want to see exactly what the plan relied on? See <a href="/guides/request-claim-file-and-criteria/">how to request your claim file and the criteria</a>.</p>
 <p>Only have an Explanation of Benefits? See <a href="/guides/eob-vs-denial-letter/">EOB vs. denial letter: how to tell the difference</a>.</p>
+<p>Looking up a code? See <a href="/guides/denial-codes-explained/">our denial code cheat sheet</a>.</p>
 """,
 "faq": [
 ("What does CO mean on a denial?",
@@ -864,6 +913,7 @@ ARTICLES = [
 <h2>Medicare Advantage</h2>
 <p>In Medicare Advantage, appeals of prior authorization denials succeed often. In 2024, 80.7% of appealed prior authorization denials were fully or partly overturned. <a href="/guides/medicare-advantage-appeal/">How to appeal in Medicare Advantage</a>.</p>
 <p>Denied an MRI or CT scan? See <a href="/guides/mri-ct-scan-denial/">how to appeal an imaging denial</a>. Denied a genetic test or fertility treatment? See <a href="/guides/genetic-testing-denied/">genetic testing denied</a> and <a href="/guides/fertility-treatment-denied/">fertility treatment denied</a>.</p>
+<p>Want your doctor to talk to the plan's reviewer directly? See <a href="/guides/peer-to-peer-review/">how to request a peer-to-peer review</a>.</p>
 """,
 "faq": [
 ("What does denial code CO-197 mean?",
@@ -912,6 +962,7 @@ ARTICLES = [
 <p>Denied mental health or substance use treatment? See <a href="/guides/mental-health-parity-denial/">how to use parity rules</a>.</p>
 <p>Denied physical therapy or home health care? See <a href="/guides/physical-therapy-denial/">physical therapy denials</a> and <a href="/guides/home-health-care-denial/">home health care denials</a>.</p>
 <p>Want to see exactly what the plan relied on? See <a href="/guides/request-claim-file-and-criteria/">how to request your claim file and the criteria</a>.</p>
+<p>Want your doctor to talk to the plan's reviewer directly? See <a href="/guides/peer-to-peer-review/">how to request a peer-to-peer review</a>.</p>
 """,
 "faq": [
 ("What is a letter of medical necessity?",
@@ -1006,6 +1057,7 @@ ARTICLES = [
 <li><strong>243:</strong> services not authorized by network/primary care providers.</li>
 </ul>
 <p>Got a bill for an ambulance ride? See <a href="/guides/ambulance-claim-denied/">ambulance claim denied</a>.</p>
+<p>Had surgery at an in-network hospital? See <a href="/guides/out-of-network-bill-in-network-surgery/">out-of-network bills after in-network surgery</a>.</p>
 """,
 "faq": [
 ("Does the No Surprises Act cover ground ambulances?",
@@ -1516,6 +1568,7 @@ ARTICLES = [
 <li><strong>Bills you think are wrong:</strong> CMS's No Surprises Help Desk at 1-800-985-3059.</li>
 <li><strong>Job-based and individual plans:</strong> your state's insurance department. <a href="/states/">Find your state</a>.</li>
 </ul>
+<p>Looking up a code? See <a href="/guides/denial-codes-explained/">our denial code cheat sheet</a>.</p>
 """,
 "faq": [
 ("What does denial code CO-16 mean?",
@@ -1682,6 +1735,7 @@ ARTICLES = [
 <h2>A note on medical equipment in Medicare</h2>
 <p>Medicare stopped using Certificates of Medical Necessity and DME Information Forms for medical equipment claims with dates of service on or after January 1, 2023, after stakeholders said the forms were burdensome and duplicative of information already on the claim or in the medical record. If a supplier asks you for one of these older forms, the medical record is what counts now.</p>
 <p>Medical equipment denied? See <a href="/guides/durable-medical-equipment-denial/">durable medical equipment denials</a>.</p>
+<p>Want your doctor to talk to the plan's reviewer directly? See <a href="/guides/peer-to-peer-review/">how to request a peer-to-peer review</a>.</p>
 """,
 "faq": [
 ("What is a letter of medical necessity?",
@@ -1917,6 +1971,7 @@ ARTICLES = [
 <li><strong>If the plan says no again,</strong> ask for <a href="/guides/external-review/">independent external review</a>. <a href="/states/">Find your state's rules</a>.</li>
 </ol>
 <p>Before you schedule a scan the plan hasn't approved, ask the imaging center what you'd owe if the plan doesn't pay.</p>
+<p>Want your doctor to talk to the plan's reviewer directly? See <a href="/guides/peer-to-peer-review/">how to request a peer-to-peer review</a>.</p>
 """,
 "faq": [
 ("Does Original Medicare need prior authorization for an MRI?",
@@ -3128,6 +3183,7 @@ ARTICLES = [
 <li><strong>Don't pay a disputed balance</strong> until you understand it, but don't ignore real bills either. Ask the provider to hold the account while you appeal.</li>
 <li><strong>File the appeal</strong> before the earliest possible deadline. <a href="/guides/how-to-appeal-a-health-insurance-denial/">The six steps to appeal</a>.</li>
 </ol>
+<p>Had surgery at an in-network hospital? See <a href="/guides/out-of-network-bill-in-network-surgery/">out-of-network bills after in-network surgery</a>.</p>
 """,
 "faq": [
 ("Is an Explanation of Benefits a bill?",
@@ -3141,5 +3197,291 @@ ARTICLES = [
 ],
 "related": ['how-to-read-a-denial-letter', 'billing-coding-error-denial', 'how-to-appeal-a-health-insurance-denial'],
 "sources": ['cms_eob', 'mia_eob', 'erisa_ecfr', 'dol_claims_faq', 'cfr_147136_ecfr', 'medicare_msn_page', 'medicare_partd_eob', 'cms_partc', 'cfr_438404', 'hcgov_internal'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'peer-to-peer-review',
+"tags": ['reason:medical_necessity'],
+"reviewed": ('2026-12-21', 'December 21, 2026'),
+"title": 'Peer-to-Peer Review: How to Ask Your Doctor to Request One',
+"h1": 'Peer-to-peer review: what it is and how to ask for one',
+"desc": "A peer-to-peer review is a call between your doctor and the insurer's reviewer about a denial. How it works, which rules require it, what to give your doctor, and why you still need to watch your appeal deadline.",
+"minutes": 7,
+"short": "<p><strong>Short answer:</strong> A <strong>peer-to-peer review</strong> is a conversation between your doctor and a clinician who reviews requests for the plan. It can clear up a medical necessity or prior authorization denial without a full appeal. Your doctor's office has to ask for it, so call them <strong>the day you get the denial</strong>. Some states set a time limit for the plan to hold the call. It <strong>isn't an appeal</strong>, so keep your appeal deadline on the calendar and file on time either way.</p>",
+"body": """
+<h2>What a peer-to-peer review is</h2>
+<p>When a plan denies care as not medically necessary, a reviewer has usually looked at paperwork, not at you. A peer-to-peer review lets the doctor who ordered the care talk directly with a clinician on the plan's side: what's wrong, what's been tried, and why this service is needed now.</p>
+<p>It fits best when the denial turns on <strong>medical judgment</strong> or <strong>missing clinical details</strong>. It won't do much when the plan simply excludes the service, or when the problem is a billing mistake. For those, see <a href="/guides/not-covered-denial/">not covered</a> and <a href="/guides/billing-coding-error-denial/">billing and coding errors</a>.</p>
+<p>You usually won't be on the call. Your job is to ask for it quickly, make sure your doctor has what they need, and protect your deadline.</p>
+
+<h2>Is the plan required to offer one?</h2>
+<p>It depends on your state and your plan. A December 2025 white paper from the National Association of Insurance Commissioners (NAIC), the group of state insurance regulators, counted <strong>26 jurisdictions</strong> with provisions for peer-to-peer processes in their prior authorization rules. The details vary a lot. Some examples:</p>
+<ul>
+<li><strong>Colorado:</strong> when a request for care that hasn't happened yet is denied, the provider can ask for a peer-to-peer conversation, orally or in writing. It must take place within <strong>5 calendar days</strong> of the carrier receiving the request.</li>
+<li><strong>Maryland:</strong> if the provider believes a denial warrants immediate reconsideration, the reviewing company must let the provider speak by phone with the physician who made the decision, within <strong>24 hours</strong> of the provider asking.</li>
+<li><strong>New York:</strong> if the reviewer denied the care without trying to discuss it with the provider who recommended it, that provider can request a reconsideration. Except for reviews of care already received, it must happen within <strong>one business day</strong> of the request.</li>
+<li><strong>Texas:</strong> the call comes first. Before issuing a denial based on medical necessity, appropriateness, or the experimental or investigational nature of the care, the reviewing company must give the provider a reasonable opportunity to discuss the treatment plan with a physician.</li>
+<li><strong>New Hampshire:</strong> a provider can request the review before the prior authorization decision, or after a denial but before a formal grievance is filed. It must be available within <strong>2 business days</strong> of the request.</li>
+</ul>
+<p>State insurance rules like these generally don't reach <a href="/guides/self-funded-employer-plans/">self-funded employer plans</a>. The federal claims rule for job-based plans spells out your appeal rights but doesn't mention peer-to-peer calls. Your plan may still offer them, so it's worth asking. Your <a href="/states/">state insurance department</a> can tell you what your state requires.</p>
+
+<h2>Medicare</h2>
+<ul>
+<li><strong>Medicare Advantage:</strong> CMS guidance says plans <strong>may</strong> hold voluntary peer-to-peer discussions with the requesting or treating provider to gather more evidence on a prior authorization request. It also says plans shouldn't use those calls to push for substantive changes to a pending request. Once the plan has issued a denial, the formal route is a <strong>reconsideration</strong>. For care you haven't received yet, the physician treating you can request a standard reconsideration on your behalf after notifying you. The deadline is short: <strong>65 calendar days</strong> from the date on the denial notice. <a href="/guides/medicare-advantage-appeal/">How Medicare Advantage appeals work</a>.</li>
+<li><strong>Original Medicare:</strong> most services don't need prior authorization, but a CMS test program called the <strong>WISeR Model</strong> began in January 2026 for selected services in six states: Arizona, New Jersey, Ohio, Oklahoma, Texas and Washington. Under it, a provider whose request isn't approved can resubmit it an unlimited number of times and can ask for a peer-to-peer review as part of the resubmission. If the claim is later denied, the usual <a href="/guides/original-medicare-appeal/">Medicare appeal rights</a> still apply.</li>
+</ul>
+
+<h2>How to ask for one</h2>
+<ol>
+<li><strong>Call your doctor's office right away.</strong> Ask for the person who handles prior authorizations or denials. Say: “My plan denied this. Can the doctor request a peer-to-peer review?”</li>
+<li><strong>Call the plan yourself.</strong> Use the number on the denial and ask: “Do you offer a peer-to-peer review for this denial? What number should my doctor call? Is there a cutoff for requesting it, and does it have to happen before an appeal is filed?” Write down the date, the name of the person you spoke with, and the answers.</li>
+<li><strong>Pass it on in writing.</strong> Send your doctor's office the denial letter, the reference number, the phone number and any cutoff date.</li>
+<li><strong>Follow up.</strong> Check back in a day or two to see whether the call was scheduled, and afterward to find out what was said.</li>
+</ol>
+<p>The order can matter. In New Hampshire, for example, the review comes before a grievance is filed. Some states also fold these calls into their own reconsideration process, which is why it's worth asking the plan about timing on day one.</p>
+
+<h2>What to give your doctor before the call</h2>
+<p>These calls can be short. A one-page summary helps your doctor get to the point:</p>
+<ul>
+<li>The <strong>exact reason</strong> for the denial, copied word for word from the letter.</li>
+<li>The <strong>guideline or criteria</strong> the plan used. <a href="/guides/request-claim-file-and-criteria/">How to request it</a>.</li>
+<li>What you've <strong>already tried</strong>, with dates and results: medicines, therapy, other tests.</li>
+<li>What's <strong>changed or getting worse</strong>, and what happens if you wait.</li>
+<li>Any <strong>records the plan may not have</strong>, such as a recent scan or a specialist's note.</li>
+</ul>
+<p>Your doctor can also ask the reviewer some useful questions: Which requirement wasn't met? What document would change the decision? What's your specialty? In Texas, the discussion must cover the clinical basis for the decision and what documentation, if any, might lead to a different decision on appeal.</p>
+
+<h2>A peer-to-peer review isn't an appeal</h2>
+<p>This is where people get hurt. A phone call between doctors doesn't replace your written appeal, and you shouldn't assume it pauses your deadline.</p>
+<ul>
+<li>Colorado's rule says that if the conversation doesn't settle things, you can still appeal, and that you don't need to have the conversation before you ask for a review.</li>
+<li>New York's law says nothing in that section stops the patient from starting an appeal.</li>
+<li>Job-based plans must give you at least 180 days to appeal, counted from when you receive the denial. Medicare Advantage gives you less: 65 calendar days from the date on the notice. <a href="/deadline/">Check your deadline</a>.</li>
+</ul>
+<p>An appeal also gives you things a call may not. In a job-based plan, the appeal must be decided by someone who didn't make the first decision and doesn't work under that person. If the denial involved medical judgment, they must consult a health care professional with appropriate training and experience in that field of medicine.</p>
+<p><strong>If it's urgent,</strong> don't wait on a callback. Ask for an <a href="/guides/urgent-expedited-appeal/">expedited appeal</a> at the same time.</p>
+
+<h2>After the call</h2>
+<ul>
+<li><strong>If the denial is reversed,</strong> get the approval in writing: the approval number, the service, the dates it covers, and the provider or facility.</li>
+<li><strong>If only part is approved,</strong> you can still appeal the rest.</li>
+<li><strong>If the answer is still no,</strong> ask your doctor to write down who they spoke with, when, and what reason was given. Then build your appeal around that reason with a <a href="/guides/letter-of-medical-necessity/">letter of medical necessity</a> and the records the reviewer said were missing.</li>
+<li><strong>If the plan upholds the denial on appeal,</strong> most job-based, Marketplace and other individual plans must offer an <a href="/guides/external-review/">independent external review</a>. You generally have four months from receiving the final denial to ask.</li>
+</ul>
+""",
+"faq": [
+("Can I request a peer-to-peer review myself?",
+ "Usually your doctor or their office has to request it, because the conversation is between clinicians. You can call the plan to find out the phone number and any cutoff, then pass that to your doctor."),
+("Does a peer-to-peer review count as an appeal?",
+ "No. It's a conversation, not a formal appeal. Keep track of your appeal deadline and file on time even if a call is scheduled."),
+("How long does the insurer have to hold the call?",
+ "It depends on the state and plan. Colorado requires it within 5 calendar days of the request, and Maryland within 24 hours. Many plans set their own timing, so ask."),
+("What if my doctor won't do a peer-to-peer call?",
+ "You can still appeal. Ask the office for a letter of medical necessity and copies of your records instead, and send them with your written appeal before the deadline."),
+],
+"related": ['not-medically-necessary-denial', 'letter-of-medical-necessity', 'prior-authorization-denial'],
+"sources": ['naic_pa', 'co_p2p', 'md_p2p', 'nh_p2p', 'ny_4903', 'tx_p2p', 'tdi_fi_si', 'erisa_lii', 'cms_cd_guidance', 'cfr_422578', 'cms_wiser_faq', 'medicare_compare', 'hcgov_external', 'cfr_147136_ecfr'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'out-of-network-bill-in-network-surgery',
+"tags": ['reason:out_of_network'],
+"reviewed": ('2026-12-21', 'December 21, 2026'),
+"title": 'Out-of-Network Bill After In-Network Surgery? What to Do',
+"h1": 'Out-of-network bill after surgery at an in-network hospital',
+"desc": "Your hospital was in network, but the anesthesiologist, lab or assistant surgeon wasn't. When the No Surprises Act protects you, when a signed consent form counts, and how to fight the bill.",
+"minutes": 7,
+"short": "<p><strong>Short answer:</strong> If you have private insurance and had surgery at an <strong>in-network hospital or surgery center</strong>, out-of-network providers such as the anesthesiologist, radiologist, pathologist, lab or assistant surgeon generally <strong>can't bill you more than your in-network share</strong>, and a consent form can't change that. Another out-of-network provider, such as the surgeon, can bill you more only if you signed a proper federal consent form in advance. Compare the bill with your Explanation of Benefits, dispute it in writing, and call the No Surprises Help Desk at <strong>1-800-985-3059</strong>.</p>",
+"body": """
+<h2>Why this happens</h2>
+<p>A single operation can bring bills from several providers: the hospital, the surgeon, an assistant surgeon, anesthesia, radiology, pathology and a lab. Each may have its own contract with your plan, or none. You chose an in-network hospital, but you probably didn't choose everyone who worked on your case.</p>
+<p>The federal <strong>No Surprises Act</strong> covers this situation. It has applied since plan years beginning on or after January 1, 2022. This guide covers planned surgery at an in-network facility. For emergencies and the broader rules, see <a href="/guides/out-of-network-denial/">out-of-network denials and surprise bills</a>.</p>
+
+<h2>Check that you're covered</h2>
+<p>All of these should be true:</p>
+<ul>
+<li><strong>You have a job-based, Marketplace or other individual health plan.</strong> The No Surprises Act's rules don't apply to Medicare, Medicaid, CHIP, TRICARE, VA care or Indian Health Service coverage. They also don't cover short-term plans, health care sharing ministries, retiree-only plans, disease-specific policies such as cancer-only plans, hospital indemnity or accident-only policies, or standalone dental and vision plans.</li>
+<li><strong>The facility was in network.</strong> The rule covers in-network hospitals, hospital outpatient departments, critical access hospitals and ambulatory surgical centers. It doesn't cover non-emergency care at a doctor's office.</li>
+<li><strong>The service is one your plan covers.</strong> If the plan wouldn't have paid even in network, the problem is a coverage denial, not a surprise bill. <a href="/guides/not-covered-denial/">What to do about that</a>.</li>
+</ul>
+<p>The protection isn't limited to the operating room. A “visit” to the facility includes equipment and devices, telemedicine, imaging, lab work, and care before and after the operation, <strong>even if that provider wasn't at the facility</strong>. A sample sent from the hospital to an outside lab can count.</p>
+
+<h2>Providers who can never ask you to give up protection</h2>
+<p>For these services at an in-network facility, you're protected even if you signed something:</p>
+<ul>
+<li>Anesthesiology, pathology, radiology, neonatology and emergency medicine.</li>
+<li>Assistant surgeons, hospitalists and intensivists.</li>
+<li>Diagnostic services, including radiology and lab work.</li>
+<li>Any service where no in-network provider was available at that facility to do it.</li>
+</ul>
+<p>The same goes for <strong>unforeseen, urgent needs</strong> that come up during your care. If a problem arises mid-surgery and another doctor is called in, an earlier consent form doesn't cover that.</p>
+
+<h2>When a signed form does count</h2>
+<p>Other out-of-network providers, such as the surgeon you picked, can bill you at out-of-network rates only if they gave you proper notice and you agreed in writing. To be valid:</p>
+<ul>
+<li><strong>Timing.</strong> If you scheduled at least 72 hours ahead, you must get the notice at least 72 hours before the service. If you scheduled within 72 hours, you must get it the day you made the appointment. If it's given on the day of the service, it must come at least 3 hours before.</li>
+<li><strong>Separate.</strong> It must be physically separate from other documents, not buried in admission paperwork.</li>
+<li><strong>Complete.</strong> It must say the provider is out of network, give a good-faith estimate of the charges, and say that consent is optional and you could use an in-network provider instead.</li>
+<li><strong>Understandable.</strong> It must be offered in the 15 most common languages in the state or region. If yours isn't one of them and you can't understand the form, you need a qualified interpreter for the consent to count.</li>
+<li><strong>Voluntary and signed.</strong> You must sign before the service, and you must get a copy.</li>
+</ul>
+<p>You can <strong>take back your consent</strong> in writing any time before you get the service. If the notice or consent didn't meet the rules, CMS says the protections apply as if you'd never signed.</p>
+<p>One caution before surgery: a provider may refuse to treat you if you don't sign, unless state law says otherwise. If that happens, ask your plan for an in-network surgeon.</p>
+
+<h2>What you should owe</h2>
+<p>When you're protected, your plan has to:</p>
+<ul>
+<li>Charge you <strong>no more than your in-network cost sharing</strong> for the service.</li>
+<li>Count what you pay toward your <strong>in-network deductible and out-of-pocket maximum</strong>.</li>
+<li>Send the provider an initial payment or a notice of denial within 30 calendar days of getting the information it needs to decide the claim.</li>
+</ul>
+<p>The rest is between the plan and the provider. The provider can't bill you for it.</p>
+
+<h2>Step by step: fighting the bill</h2>
+<ol>
+<li><strong>Wait for the Explanation of Benefits (EOB).</strong> If a bill arrives first, ask your plan whether the provider sent it a claim. <a href="/guides/eob-vs-denial-letter/">How to read an EOB</a>.</li>
+<li><strong>Compare the two.</strong> Find the “what you owe” amount on the EOB and check whether it was worked out at in-network rates. If you can't tell, ask the plan: “Was this claim processed under the No Surprises Act?”</li>
+<li><strong>If the bill is higher than the EOB amount,</strong> dispute it with the provider in writing. There's a sample below.</li>
+<li><strong>If the EOB used out-of-network rates,</strong> the plan may have made the mistake. Ask it to reprocess the claim, and file a written internal appeal if it won't. For most private plans you have at least 180 days from when you receive the denial notice. <a href="/deadline/">Check your deadline</a>.</li>
+<li><strong>Ask for a copy of any consent form</strong> the provider says you signed. Check the date and time, the estimate, and whether the service is on the “never” list above.</li>
+<li><strong>File a complaint</strong> with the No Surprises Help Desk: 1-800-985-3059, or online at cms.gov/medical-bill-rights. The Help Desk can't force a provider to change its charges, but complaints are reviewed and sent to the right enforcement agency when appropriate.</li>
+<li><strong>If the plan upholds its decision,</strong> ask for an <a href="/guides/external-review/">external review</a>. Disputes over whether the No Surprises Act applies qualify. You generally have four months from receiving the final decision to ask.</li>
+</ol>
+<p>If the bill has gone to collections, CMS suggests considering a complaint to the Consumer Financial Protection Bureau at 1-855-411-2372. Your state may have stronger protections too. <a href="/states/">Find your state insurance department</a>.</p>
+
+<h2>Sample letter to the provider</h2>
+<blockquote><p>Re: Patient [name], account number [number], date of service [date]</p>
+<p>I received a bill for $[amount] for [anesthesia / radiology / lab / other] services connected with my surgery at [facility], which is in my health plan's network. I believe this bill is covered by the federal No Surprises Act (45 CFR 149.420), which bars billing me for more than my in-network cost sharing.</p>
+<p>My plan's Explanation of Benefits, enclosed, shows my share as $[amount]. Please correct the balance to that amount. Please also put the account on hold and don't send it to collections while this is reviewed. If you believe I agreed to be billed at out-of-network rates, send me a copy of the signed notice and consent form, with the dates and times.</p>
+<p>[Name, address, phone, date]</p></blockquote>
+
+<h2>Before your next surgery</h2>
+<ul>
+<li>Ask the plan to confirm that <strong>both</strong> the facility and the surgeon are in network. Note the date and the name of the person you spoke with.</li>
+<li>Read anything titled “Surprise Billing Protection Form” before you sign. That's the federal consent form, and it says you aren't required to sign.</li>
+<li>If the surgery itself needs approval, make sure the authorization is in place. <a href="/guides/prior-authorization-denial/">Prior authorization denials</a>.</li>
+</ul>
+""",
+"faq": [
+("Can an anesthesiologist balance bill me if the hospital was in network?",
+ "Generally no, if you have a job-based, Marketplace or other individual plan. The No Surprises Act limits you to in-network cost sharing for anesthesia at an in-network hospital or surgery center, and the anesthesiologist can't use a consent form to get around it."),
+("I signed a form before surgery. Do I have to pay the out-of-network bill?",
+ "Not necessarily. Consent never counts for services such as anesthesia, radiology, pathology, lab work or assistant surgeons. For other providers, the form must meet federal rules on timing, content and signature. Ask for a copy and check it."),
+("Does the No Surprises Act apply if I have Medicare?",
+ "No. Its billing protections are for job-based, Marketplace and other individual health plans. If you have Medicare, call 1-800-MEDICARE (1-800-633-4227) about a bill you don't understand."),
+("Does this cover surgery at my doctor's office?",
+ "No. For non-emergency care, the federal rule covers in-network hospitals, hospital outpatient departments, critical access hospitals and ambulatory surgical centers, not doctors' offices. Check whether your state has its own rules."),
+],
+"related": ['out-of-network-denial', 'eob-vs-denial-letter', 'external-review'],
+"sources": ['cfr_149420', 'cfr_14930', 'usc_300gg132', 'cfr_2590716', 'cms_nsa_toolkit', 'cms_nsa_helping', 'cms_nsa_forms', 'dol_nsa', 'erisa_lii', 'hcgov_internal', 'cfr_147136'],
+},
+# ---------------------------------------------------------------------------
+{
+"slug": 'denial-codes-explained',
+"tags": ['start'],
+"reviewed": ('2026-12-21', 'December 21, 2026'),
+"title": 'Denial Codes Explained: A Cheat Sheet for Patients (CARC)',
+"h1": 'Denial codes explained: a cheat sheet for patients',
+"desc": "What CO-50, PR-1, CO-97, OA-23 and other claim adjustment codes mean in plain language, who usually fixes each one, and what to do next.",
+"minutes": 7,
+"short": "<p><strong>Short answer:</strong> A code like <strong>CO-50</strong> has two parts. The <strong>letters</strong> say who is responsible for the unpaid amount: <strong>PR</strong> means the patient, and <strong>CO</strong> generally means it shouldn't be billed to you. The <strong>number</strong> says why the plan paid less or nothing. Some numbers are routine math (1, 2, 3 and CO-45), some are for the billing office to fix (16, 18, 252), and some are real denials you may want to appeal (50, 55, 96, 197, 204). Use the tables below to see which kind you have.</p>",
+"body": """
+<h2>Where these codes come from</h2>
+<p>The numbers are <strong>Claim Adjustment Reason Codes</strong>, or CARCs. They're a national list kept by X12, a standards organization, and plans use them to tell providers how a claim was handled. Your provider's billing office can tell you which codes the plan sent. Your plan's own letter or Explanation of Benefits (EOB) may use different codes, with a key at the bottom. If so, use the plan's key, not this page.</p>
+<p>X12 updates its code lists three times a year, and the official descriptions are short and technical. The meanings below are our plain-language versions. The official wording is linked in the sources.</p>
+
+<h2>Start with the letters</h2>
+<ul>
+<li><strong>PR, Patient Responsibility:</strong> an amount that may be billed to you, typically a deductible or copay.</li>
+<li><strong>CO, Contractual Obligation:</strong> the reduction comes from a contract between the plan and the provider, or from a regulation. CMS's manual says these amounts are generally a write-off for the provider and generally aren't billed to the patient.</li>
+<li><strong>OA, Other Adjustment:</strong> used when no other group code fits.</li>
+<li><strong>PI, Payor Initiated Reduction:</strong> a reduction started by the payer.</li>
+</ul>
+<p>For Medicare the rule is firm: CMS says people with Medicare may be billed <strong>only when group code PR is used</strong>. So if you're being billed for an amount marked CO, ask the billing office to explain why before you pay.</p>
+
+<h2>Usually not a denial: routine math</h2>
+<ul>
+<li><strong>1:</strong> your deductible.</li>
+<li><strong>2:</strong> your coinsurance (a percentage).</li>
+<li><strong>3:</strong> your copay.</li>
+<li><strong>45:</strong> the charge is more than the plan's allowed or contracted amount. With <strong>CO</strong>, that's usually the network discount and generally isn't billed to you. With <strong>PR</strong>, the plan is marking the difference as yours, which can happen with an out-of-network provider. Don't treat PR-45 as routine: <a href="/guides/out-of-network-denial/">check whether surprise billing rules protect you</a>.</li>
+<li><strong>23:</strong> shows the effect of what another insurer already paid or adjusted.</li>
+</ul>
+<p>Apart from PR-45, there's usually nothing to appeal here unless the math is wrong. For example, the plan may have missed that you'd already met your deductible. If so, call the plan and ask it to reprocess the claim.</p>
+
+<h2>Usually fixed by the billing office</h2>
+<ul>
+<li><strong>4:</strong> the procedure code doesn't match its modifier.</li>
+<li><strong>11:</strong> the diagnosis doesn't match the procedure.</li>
+<li><strong>16:</strong> the claim is missing information or has an error.</li>
+<li><strong>18:</strong> an exact duplicate of another claim.</li>
+<li><strong>29:</strong> the claim was filed too late. <a href="/guides/timely-filing-denial/">Timely filing denials</a>.</li>
+<li><strong>97:</strong> the plan considers this service already included in the payment for another one (often called “bundled”).</li>
+<li><strong>226:</strong> the plan asked the provider for information and didn't get it, or didn't get it in time.</li>
+<li><strong>252:</strong> the plan needs an attachment or other document to decide the claim.</li>
+</ul>
+<p>Call the provider's billing office first, read them the code, and ask what they'll do and by when. <a href="/guides/billing-coding-error-denial/">How to get a billing error fixed</a>.</p>
+
+<h2>Questions about your coverage</h2>
+<ul>
+<li><strong>22:</strong> another insurer may be responsible (coordination of benefits).</li>
+<li><strong>26:</strong> the service was before your coverage started.</li>
+<li><strong>27:</strong> the service was after your coverage ended.</li>
+<li><strong>31:</strong> the plan can't match you to a member.</li>
+<li><strong>109:</strong> the claim went to the wrong plan or contractor.</li>
+<li><strong>227:</strong> the plan asked <strong>you</strong> for information and didn't get it, or it was incomplete. This one is yours to fix, so look for a letter or form you haven't answered.</li>
+</ul>
+<p>For 26, 27 and 31, check your member ID, name, date of birth and coverage dates with the plan. A typo or an old insurance card can be the whole problem.</p>
+<p>For 22, tell each plan about the other. When you have two plans, the primary one processes the claim first, and the secondary one then handles what's left. If one of them is Medicare, report changes in your other insurance to the Benefits Coordination &amp; Recovery Center at 1-855-798-2627, and tell your providers too.</p>
+
+<h2>Real denials you may want to appeal</h2>
+<ul>
+<li><strong>50:</strong> the plan doesn't consider the service medically necessary. <a href="/guides/not-medically-necessary-denial/">What to do</a>.</li>
+<li><strong>55:</strong> the plan considers it experimental or investigational. <a href="/guides/experimental-investigational-denial/">What to do</a>.</li>
+<li><strong>56:</strong> the plan says the treatment hasn't been proven effective.</li>
+<li><strong>58:</strong> the plan says the care was given in the wrong kind of place, such as a hospital instead of an office.</li>
+<li><strong>96:</strong> a non-covered charge. <a href="/guides/not-covered-denial/">What to do</a>.</li>
+<li><strong>204:</strong> not covered under your current benefit plan.</li>
+<li><strong>119:</strong> you've reached the benefit maximum for the period, such as a visit limit.</li>
+<li><strong>151:</strong> the plan says the records don't support this many services, or this often.</li>
+<li><strong>197:</strong> approval or notice was required and is missing. <a href="/guides/prior-authorization-denial/">What to do</a>.</li>
+<li><strong>198:</strong> the care went beyond what was approved.</li>
+<li><strong>242:</strong> the provider wasn't in network or wasn't your primary care provider. <a href="/guides/out-of-network-denial/">What to do</a>.</li>
+<li><strong>288:</strong> a referral is missing.</li>
+</ul>
+<p>Even here, start with a call to the billing office. A 197 may mean the approval exists but its number was left off the claim. If it isn't a paperwork problem, move to a written appeal.</p>
+
+<h2>Look for a remark code too</h2>
+<p>Many reason codes come with a second code that adds detail, called a <strong>Remittance Advice Remark Code</strong>. They often start with M, MA or N. Codes 16, 96, 226, 227 and 252 are supposed to come with at least one, so ask for it if you don't see it. A few that matter to patients:</p>
+<ul>
+<li><strong>M51:</strong> a missing, incomplete or invalid procedure code.</li>
+<li><strong>M76:</strong> a missing, incomplete or invalid diagnosis.</li>
+<li><strong>N830:</strong> the claim was processed under federal or state surprise billing rules. Amounts marked OA, CO or PI can't be collected from you, and anything you paid above the PR amount must be refunded.</li>
+<li><strong>N879:</strong> the provider got your consent for out-of-network billing, but consent isn't allowed for that service, so balance billing is prohibited. <a href="/guides/out-of-network-bill-in-network-surgery/">More on surprise bills after surgery</a>.</li>
+</ul>
+
+<h2>What to do with your code</h2>
+<ol>
+<li><strong>Write down the whole code,</strong> letters and number, plus any remark code, the claim number, and the amount next to it. One claim can have several codes.</li>
+<li><strong>Match it to a group above.</strong></li>
+<li><strong>Ask the plan for the full reason.</strong> For most job-based, Marketplace and other individual plans (not older “grandfathered” ones), a denial notice must include the denial code <strong>and its meaning</strong>, along with a description of the standard the plan used.</li>
+<li><strong>Call the billing office</strong> if it looks like paperwork, and ask them to put your account on hold while they fix it.</li>
+<li><strong>Note your appeal deadline now,</strong> even if the billing office says it will handle things. <a href="/deadline/">Work out your deadline</a>.</li>
+<li><strong>Appeal in writing</strong> if the denial stands. Answer the plan's stated reason, not just the code. <a href="/guides/how-to-appeal-a-health-insurance-denial/">The six steps to appeal</a>.</li>
+</ol>
+<p>Stuck? Your <a href="/states/">state insurance department</a> can help with plans it regulates. For Medicare, call 1-800-MEDICARE (1-800-633-4227).</p>
+""",
+"faq": [
+("What's the difference between CO and PR on a medical bill?",
+ "PR means patient responsibility: an amount that may be billed to you, such as a deductible or copay. CO means contractual obligation: a reduction under the provider's contract or a regulation, which CMS says generally isn't billed to the patient."),
+("What does CO-45 mean?",
+ "The provider's charge is more than the plan's allowed or contracted amount. It's usually the network discount, not a denial. PR-45 is different: it marks the amount as your responsibility, so check whether surprise billing rules protect you before you pay."),
+("What does CO-97 mean?",
+ "The plan considers the service included in the payment for another service that was already processed. The provider's billing office can check whether it was coded correctly."),
+("What does PR-204 mean?",
+ "The plan says the service, equipment or drug isn't covered under your current benefit plan, and it has marked the amount as your responsibility. Check your plan documents and appeal if you think it should be covered."),
+],
+"related": ['how-to-read-a-denial-letter', 'billing-coding-error-denial', 'eob-vs-denial-letter'],
+"sources": ['x12', 'x12_group', 'x12_rarc', 'x12_faq', 'cms_ch22', 'cms_remit', 'naic_using', 'medicare_cob', 'cfr_147136_ecfr'],
 },
 ]
